@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import importlib.util
 import logging
 import math
 import re
@@ -68,17 +69,19 @@ class EmbeddingService:
         return self._mode
 
     def status(self) -> Dict[str, Any]:
-        # Don't block startup downloading a huge model just for /health unless already loaded
-        if not self._init_attempted:
-            hf_installed = False
-            try:
-                import sentence_transformers  # noqa: F401
-
-                hf_installed = True
-            except Exception:
-                hf_installed = False
+        # Never import sentence_transformers/torch inside /health or when disabled
+        if not settings.enable_hf_embeddings:
             return {
-                "provider": "huggingface-sentence-transformers" if (hf_installed and settings.enable_hf_embeddings) else "fallback-hashed-bow",
+                "provider": "fallback-hashed-bow (HF disabled via config)",
+                "model": settings.embedding_model,
+                "dimension": self._dim,
+                "loaded": self._init_attempted,
+                "ready": True,
+            }
+        if not self._init_attempted:
+            hf_installed = importlib.util.find_spec("sentence_transformers") is not None
+            return {
+                "provider": "huggingface-sentence-transformers" if hf_installed else "fallback-hashed-bow",
                 "model": settings.embedding_model,
                 "loaded": False,
                 "ready": True,

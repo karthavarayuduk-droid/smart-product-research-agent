@@ -13,9 +13,11 @@ pymongo>=4.9.0
 # AI & Embeddings
 groq>=0.11.0
 numpy>=1.26.0
-# Optional heavy ML dependencies (app falls back cleanly if unavailable on host/Python version)
-sentence-transformers>=3.0.0; python_version < "3.14"
+# CPU-only FAISS vector index (lightweight; skips on Python 3.14 where wheels are unavailable)
 faiss-cpu>=1.8.0; python_version < "3.14"
+# Note: sentence-transformers (PyTorch/CUDA) is intentionally omitted from production
+# requirements so Render Free (512 MB RAM) does not OOM. For local Hugging Face embeddings,
+# install: pip install -r requirements-ml.txt
 
 # Monitoring & Observability
 prometheus-client>=0.21.0

@@ -354,3 +354,35 @@ def test_mongodb_disconnection_fails_safely(monkeypatch):
 
         me = c.get("/auth/me")
         assert me.status_code == 503
+
+
+def test_embedding_fallback_when_hf_disabled(monkeypatch):
+    import sys
+    import builtins
+    from app.services.embedding_service import EmbeddingService
+
+    monkeypatch.setattr(settings, "enable_hf_embeddings", False)
+
+    # Guard against any import of sentence_transformers or torch
+    real_import = builtins.__import__
+
+    def guarded_import(name, *args, **kwargs):
+        if name.startswith("sentence_transformers") or name.startswith("torch"):
+            raise AssertionError(f"Unexpected heavy ML import when HF is disabled: {name}")
+        return real_import(name, *args, **kwargs)
+
+    monkeypatch.setattr(builtins, "__import__", guarded_import)
+    monkeypatch.delitem(sys.modules, "sentence_transformers", raising=False)
+    monkeypatch.delitem(sys.modules, "torch", raising=False)
+
+    svc = EmbeddingService()
+    st_before = svc.status()
+    assert "fallback-hashed-bow" in st_before["provider"]
+    assert st_before["ready"] is True
+
+    vecs = svc.encode(["Apple iPhone 16 smartphone", "MacBook Air M3 laptop"])
+    assert vecs.shape == (2, 384)
+    assert svc.mode == "fallback-hashed-bow (HF disabled via config)"
+    assert svc.status()["loaded"] is True
+    assert "sentence_transformers" not in sys.modules
+    assert "torch" not in sys.modules

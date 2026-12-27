@@ -1,0 +1,4 @@
+# Optional local development dependencies for Hugging Face Sentence Transformers.
+# Not installed by default on Render Free (512 MB RAM) to avoid PyTorch/CUDA OOM.
+-r requirements.txt
+sentence-transformers>=3.0.0; python_version < "3.14"
