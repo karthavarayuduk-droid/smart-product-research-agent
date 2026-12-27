@@ -22,16 +22,34 @@ class Settings:
     app_env: str = os.getenv("APP_ENV", "development")
     port: int = int(os.getenv("PORT", "8000"))
 
-    # CORS
-    cors_origins_raw: str = os.getenv(
-        "CORS_ORIGINS",
-        "http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000",
-    )
+    # CORS (exact origins only; never wildcard with credentials)
+    _default_cors_origins: List[str] = [
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://localhost:3000",
+        "https://smart-product-research-agent-4k0xqlj1t-karthavarayuduk-1209.vercel.app",
+    ]
+    cors_origins_raw: str = os.getenv("CORS_ORIGINS", "")
+
+    @staticmethod
+    def _parse_cors_origins(raw: str) -> List[str]:
+        origins: List[str] = []
+        for item in (raw or "").split(","):
+            cleaned = item.strip().strip('"').strip("'").strip().rstrip("/")
+            if not cleaned or cleaned == "*":
+                continue
+            if cleaned not in origins:
+                origins.append(cleaned)
+        return origins
 
     @property
     def cors_origins(self) -> List[str]:
-        origins = [o.strip() for o in self.cors_origins_raw.split(",") if o.strip()]
-        return origins or ["*"]
+        configured = self._parse_cors_origins(self.cors_origins_raw)
+        origins: List[str] = []
+        for origin in [*configured, *self._default_cors_origins]:
+            if origin and origin != "*" and origin not in origins:
+                origins.append(origin)
+        return origins
 
     # Groq Cloud API
     groq_api_key: str = os.getenv("GROQ_API_KEY", "").strip()

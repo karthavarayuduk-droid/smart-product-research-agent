@@ -386,3 +386,52 @@ def test_embedding_fallback_when_hf_disabled(monkeypatch):
     assert svc.status()["loaded"] is True
     assert "sentence_transformers" not in sys.modules
     assert "torch" not in sys.modules
+
+
+def test_cors_preflight_for_production_vercel_origin():
+    prod_origin = "https://smart-product-research-agent-4k0xqlj1t-karthavarayuduk-1209.vercel.app"
+
+    # Verify parsing strips quotes, spaces, trailing slashes, and rejects wildcard '*'
+    parsed = settings._parse_cors_origins(
+        f' " {prod_origin}/ " , * , http://localhost:5173/ , , {prod_origin} '
+    )
+    assert parsed == [prod_origin, "http://localhost:5173"]
+    assert "*" not in settings.cors_origins
+    assert prod_origin in settings.cors_origins
+
+    with TestClient(app) as c:
+        for method in ("GET", "POST", "PUT", "PATCH", "DELETE"):
+            preflight = c.options(
+                "/auth/login",
+                headers={
+                    "Origin": prod_origin,
+                    "Access-Control-Request-Method": method,
+                    "Access-Control-Request-Headers": "Content-Type, Authorization",
+                },
+            )
+            assert preflight.status_code == 200, f"Preflight failed for {method}: {preflight.text}"
+            assert preflight.headers.get("access-control-allow-origin") == prod_origin
+            assert preflight.headers.get("access-control-allow-credentials") == "true"
+            allowed_methods = preflight.headers.get("access-control-allow-methods", "")
+            assert method in allowed_methods
+            allowed_headers = preflight.headers.get("access-control-allow-headers", "").lower()
+            assert "content-type" in allowed_headers
+            assert "authorization" in allowed_headers
+
+        # Disallowed origin must be rejected without Access-Control-Allow-Origin
+        evil = c.options(
+            "/auth/login",
+            headers={
+                "Origin": "https://evil.example.com",
+                "Access-Control-Request-Method": "POST",
+                "Access-Control-Request-Headers": "Content-Type",
+            },
+        )
+        assert evil.status_code == 400
+        assert "access-control-allow-origin" not in evil.headers
+
+        # Simple GET with production origin returns credentialed CORS headers
+        actual = c.get("/health", headers={"Origin": prod_origin})
+        assert actual.status_code == 200
+        assert actual.headers.get("access-control-allow-origin") == prod_origin
+        assert actual.headers.get("access-control-allow-credentials") == "true"

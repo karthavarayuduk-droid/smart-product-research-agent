@@ -91,15 +91,6 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=settings.cors_origins,
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
-
-
 @app.middleware("http")
 async def prometheus_middleware(request: Request, call_next):
     start = time.perf_counter()
@@ -108,6 +99,17 @@ async def prometheus_middleware(request: Request, call_next):
     if request.url.path != "/metrics":
         record_http_metric(request.method, request.url.path, response.status_code, duration)
     return response
+
+
+# Register CORSMiddleware LAST so it runs OUTERMOST (Starlette middleware is LIFO),
+# guaranteeing OPTIONS preflight and error responses always include CORS headers.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=settings.cors_origins,
+    allow_credentials=True,
+    allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+    allow_headers=["Content-Type", "Authorization", "Accept", "Origin", "X-Requested-With"],
+)
 
 
 # ------------------------------------------------------------------------------
