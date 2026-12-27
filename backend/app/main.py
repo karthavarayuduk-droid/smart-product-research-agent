@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import hmac
 import io
 import json
 import logging
@@ -133,7 +134,24 @@ def health_check() -> HealthResponse:
 
 
 @app.get("/metrics", tags=["Monitoring"])
-def metrics() -> Response:
+def metrics(request: Request) -> Response:
+    expected_token = (settings.prometheus_metrics_token or "").strip()
+    auth_header = request.headers.get("Authorization", "")
+    parts = auth_header.split(None, 1)
+    provided_token = parts[1].strip() if len(parts) == 2 and parts[0].lower() == "bearer" else ""
+
+    if (
+        not expected_token
+        or expected_token == "replace_with_a_strong_random_metrics_token"
+        or not provided_token
+        or not hmac.compare_digest(provided_token.encode("utf-8"), expected_token.encode("utf-8"))
+    ):
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            detail="Unauthorized.",
+            headers={"WWW-Authenticate": "Bearer"},
+        )
+
     payload, content_type = get_metrics_payload()
     return Response(content=payload, media_type=content_type)
 

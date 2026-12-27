@@ -91,6 +91,7 @@ class Settings:
         "true",
         "yes",
     )
+    prometheus_metrics_token: str = os.getenv("PROMETHEUS_METRICS_TOKEN", "").strip()
 
     # Authentication & JWT (never hardcoded; must be provided via environment)
     jwt_secret_key: str = os.getenv("JWT_SECRET_KEY", "").strip()

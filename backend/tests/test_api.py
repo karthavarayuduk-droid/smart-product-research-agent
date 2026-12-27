@@ -83,10 +83,35 @@ def test_health_endpoint(client: TestClient):
     assert body["components"]["database"]["connected"] is True
 
 
-def test_metrics_endpoint_exposes_prometheus(client: TestClient):
-    resp = client.get("/metrics")
-    assert resp.status_code == 200
-    assert "spra_http_requests_total" in resp.text or "prometheus_client" in resp.text
+def test_metrics_endpoint_exposes_prometheus(client: TestClient, monkeypatch):
+    # Unconfigured env var must deny access (fail closed)
+    monkeypatch.setattr(settings, "prometheus_metrics_token", "")
+    unconfigured = client.get("/metrics", headers={"Authorization": "Bearer any-value"})
+    assert unconfigured.status_code == 401
+    assert unconfigured.headers.get("www-authenticate") == "Bearer"
+
+    # Configure a test-only dummy token
+    test_token = "unit-test-metrics-token-placeholder"
+    monkeypatch.setattr(settings, "prometheus_metrics_token", test_token)
+
+    # Missing Authorization header -> 401
+    missing = client.get("/metrics")
+    assert missing.status_code == 401
+    assert test_token not in missing.text
+
+    # Invalid token / wrong scheme -> 401
+    invalid = client.get("/metrics", headers={"Authorization": "Bearer wrong-token"})
+    assert invalid.status_code == 401
+    assert test_token not in invalid.text
+
+    wrong_scheme = client.get("/metrics", headers={"Authorization": f"Basic {test_token}"})
+    assert wrong_scheme.status_code == 401
+
+    # Valid Bearer token -> 200 with existing Prometheus metrics
+    valid = client.get("/metrics", headers={"Authorization": f"Bearer {test_token}"})
+    assert valid.status_code == 200
+    assert "spra_http_requests_total" in valid.text or "prometheus_client" in valid.text
+    assert test_token not in valid.text
 
 
 def test_protected_endpoints_require_authentication():
