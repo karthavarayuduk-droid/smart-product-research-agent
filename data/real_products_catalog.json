@@ -1,0 +1,2161 @@
+[
+  {
+    "name": "Apple iPhone 16",
+    "brand": "Apple",
+    "category": "Smartphones",
+    "price": 799,
+    "currency": "USD",
+    "url": "https://www.apple.com/iphone-16/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "6.1-inch smartphone powered by the Apple A18 chip with a 48MP Fusion dual-camera system and MagSafe/Qi2 charging.",
+    "specifications": {
+      "Display": "6.1-inch Super Retina XDR OLED (60Hz)",
+      "Processor": "Apple A18 (3nm)",
+      "RAM": "8 GB",
+      "Storage": "128 GB / 256 GB / 512 GB",
+      "Rear Camera": "48 MP Fusion + 12 MP Ultra Wide",
+      "OS": "iOS 18"
+    },
+    "features": [
+      "Camera Control",
+      "Action Button",
+      "MagSafe",
+      "Qi2 Wireless Charging",
+      "USB-C",
+      "IP68"
+    ],
+    "battery_life": "Up to 22 hours video playback",
+    "durability": "Ceramic Shield front glass, aluminum frame, IP68 water resistance",
+    "performance": "Apple A18 delivers fast everyday performance and Apple Intelligence support.",
+    "advantages": [
+      "Strong A18 efficiency and performance",
+      "Versatile 48MP Fusion camera with macro",
+      "Broad accessory ecosystem via MagSafe"
+    ],
+    "disadvantages": [
+      "60Hz display refresh rate",
+      "USB 2 transfer speeds on USB-C port"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple iPhone 16 Plus",
+    "brand": "Apple",
+    "category": "Smartphones",
+    "price": 899,
+    "currency": "USD",
+    "url": "https://www.apple.com/iphone-16/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Larger 6.7-inch version of the iPhone 16 with extended battery life and Apple A18 chip.",
+    "specifications": {
+      "Display": "6.7-inch Super Retina XDR OLED (60Hz)",
+      "Processor": "Apple A18 (3nm)",
+      "RAM": "8 GB",
+      "Storage": "128 GB / 256 GB / 512 GB",
+      "Rear Camera": "48 MP Fusion + 12 MP Ultra Wide",
+      "OS": "iOS 18"
+    },
+    "features": [
+      "Camera Control",
+      "Action Button",
+      "MagSafe",
+      "Qi2 Wireless Charging",
+      "USB-C",
+      "IP68"
+    ],
+    "battery_life": "Up to 27 hours video playback",
+    "durability": "Ceramic Shield front glass, aluminum frame, IP68 water resistance",
+    "performance": "Apple A18 silicon paired with larger thermal footprint for sustained tasks.",
+    "advantages": [
+      "Long battery life",
+      "Large 6.7-inch OLED screen",
+      "Same A18 performance as standard iPhone 16"
+    ],
+    "disadvantages": [
+      "60Hz refresh rate",
+      "Larger footprint for one-handed use"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple iPhone 16 Pro",
+    "brand": "Apple",
+    "category": "Smartphones",
+    "price": 999,
+    "currency": "USD",
+    "url": "https://www.apple.com/iphone-16-pro/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Flagship 6.3-inch titanium smartphone featuring A18 Pro chip, 120Hz ProMotion OLED, and 5x telephoto camera.",
+    "specifications": {
+      "Display": "6.3-inch Super Retina XDR OLED 120Hz ProMotion",
+      "Processor": "Apple A18 Pro (3nm)",
+      "RAM": "8 GB",
+      "Storage": "128 GB / 256 GB / 512 GB / 1 TB",
+      "Rear Camera": "48 MP Fusion + 48 MP Ultra Wide + 12 MP 5x Telephoto",
+      "OS": "iOS 18"
+    },
+    "features": [
+      "ProMotion 120Hz",
+      "5x Telephoto",
+      "LiDAR Scanner",
+      "Titanium Frame",
+      "Camera Control",
+      "USB 3",
+      "MagSafe"
+    ],
+    "battery_life": "Up to 27 hours video playback",
+    "durability": "Grade 5 titanium frame, Ceramic Shield front, IP68 water resistance",
+    "performance": "A18 Pro provides flagship CPU, GPU, and pro video capture performance.",
+    "advantages": [
+      "5x optical telephoto lens",
+      "120Hz ProMotion display",
+      "USB 3 data transfer speeds"
+    ],
+    "disadvantages": [
+      "Base model starts at 128 GB",
+      "Higher starting price"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple iPhone 16 Pro Max",
+    "brand": "Apple",
+    "category": "Smartphones",
+    "price": 1199,
+    "currency": "USD",
+    "url": "https://www.apple.com/iphone-16-pro/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Top-tier 6.9-inch iPhone with titanium design, A18 Pro silicon, 256 GB base storage, and longest iPhone battery life.",
+    "specifications": {
+      "Display": "6.9-inch Super Retina XDR OLED 120Hz ProMotion",
+      "Processor": "Apple A18 Pro (3nm)",
+      "RAM": "8 GB",
+      "Storage": "256 GB / 512 GB / 1 TB",
+      "Rear Camera": "48 MP Fusion + 48 MP Ultra Wide + 12 MP 5x Telephoto",
+      "OS": "iOS 18"
+    },
+    "features": [
+      "ProMotion 120Hz",
+      "5x Telephoto",
+      "LiDAR Scanner",
+      "Titanium Frame",
+      "Camera Control",
+      "USB 3",
+      "MagSafe"
+    ],
+    "battery_life": "Up to 33 hours video playback",
+    "durability": "Grade 5 titanium frame, Ceramic Shield front, IP68 water resistance",
+    "performance": "Flagship A18 Pro processing with maximum battery endurance.",
+    "advantages": [
+      "Longest battery life in iPhone 16 lineup",
+      "256 GB starting storage",
+      "Large 6.9-inch 120Hz display"
+    ],
+    "disadvantages": [
+      "Heavy and wide for compact pockets",
+      "Premium price point"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Samsung Galaxy S25",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "price": 799,
+    "currency": "USD",
+    "url": "https://www.samsung.com/us/smartphones/galaxy-s25/",
+    "source": "Samsung Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Compact 6.2-inch Android flagship powered by Snapdragon 8 Elite for Galaxy with 12 GB RAM and triple rear cameras.",
+    "specifications": {
+      "Display": "6.2-inch Dynamic AMOLED 2X LTPO (120Hz)",
+      "Processor": "Snapdragon 8 Elite for Galaxy",
+      "RAM": "12 GB",
+      "Storage": "128 GB / 256 GB",
+      "Rear Camera": "50 MP Main (OIS) + 12 MP Ultra Wide + 10 MP 3x Telephoto",
+      "Battery": "4,000 mAh",
+      "OS": "Android 15 (One UI)"
+    },
+    "features": [
+      "120Hz LTPO AMOLED",
+      "3x Optical Telephoto",
+      "Galaxy AI",
+      "Wireless Charging",
+      "IP68"
+    ],
+    "durability": "Armor Aluminum frame, IP68 dust and water resistance",
+    "performance": "Snapdragon 8 Elite with 12 GB RAM handles multitasking and mobile gaming smoothly.",
+    "advantages": [
+      "Compact ergonomic size",
+      "12 GB RAM standard",
+      "Dedicated 3x telephoto lens"
+    ],
+    "disadvantages": [
+      "4,000 mAh battery capacity is modest compared to larger phones",
+      "25W wired charging limit"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Samsung Galaxy S25+",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "price": 999,
+    "currency": "USD",
+    "url": "https://www.samsung.com/us/smartphones/galaxy-s25/",
+    "source": "Samsung Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Larger 6.7-inch QHD+ Galaxy S25 variant with 4,900 mAh battery, 45W wired charging, and Snapdragon 8 Elite for Galaxy.",
+    "specifications": {
+      "Display": "6.7-inch QHD+ Dynamic AMOLED 2X LTPO (120Hz)",
+      "Processor": "Snapdragon 8 Elite for Galaxy",
+      "RAM": "12 GB",
+      "Storage": "256 GB / 512 GB",
+      "Rear Camera": "50 MP Main (OIS) + 12 MP Ultra Wide + 10 MP 3x Telephoto",
+      "Battery": "4,900 mAh",
+      "OS": "Android 15 (One UI)"
+    },
+    "features": [
+      "QHD+ 120Hz LTPO",
+      "45W Fast Charging",
+      "Galaxy AI",
+      "3x Optical Telephoto",
+      "IP68"
+    ],
+    "durability": "Armor Aluminum frame, IP68 dust and water resistance",
+    "performance": "Flagship Snapdragon 8 Elite paired with high-resolution AMOLED display.",
+    "advantages": [
+      "Sharp QHD+ screen",
+      "Larger 4,900 mAh battery with 45W charging",
+      "256 GB base storage"
+    ],
+    "disadvantages": [
+      "Lacks built-in S Pen and 200MP sensor of Ultra model"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Samsung Galaxy S25 Ultra",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "price": 1299,
+    "currency": "USD",
+    "url": "https://www.samsung.com/us/smartphones/galaxy-s25-ultra/",
+    "source": "Samsung Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Flagship 6.9-inch titanium smartphone with integrated S Pen, 200 MP quad-camera system, and Snapdragon 8 Elite for Galaxy.",
+    "specifications": {
+      "Display": "6.9-inch QHD+ Dynamic AMOLED 2X LTPO (120Hz, Gorilla Glass Armor 2)",
+      "Processor": "Snapdragon 8 Elite for Galaxy",
+      "RAM": "12 GB",
+      "Storage": "256 GB / 512 GB / 1 TB",
+      "Rear Camera": "200 MP Main + 50 MP Ultra Wide + 50 MP 5x Periscope + 10 MP 3x Telephoto",
+      "Battery": "5,000 mAh",
+      "OS": "Android 15 (One UI)"
+    },
+    "features": [
+      "Built-in S Pen",
+      "Titanium Frame",
+      "200 MP Quad Camera",
+      "45W Wired Charging",
+      "Galaxy AI",
+      "IP68"
+    ],
+    "durability": "Titanium frame, Gorilla Glass Armor 2 anti-reflective glass, IP68",
+    "performance": "Top-tier Android flagship speed and versatile zoom photography.",
+    "advantages": [
+      "Built-in S Pen productivity",
+      "Dual telephoto zoom (3x + 5x)",
+      "Anti-reflective Gorilla Glass Armor 2"
+    ],
+    "disadvantages": [
+      "High MSRP",
+      "Large 6.9-inch size"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Google Pixel 9",
+    "brand": "Google",
+    "category": "Smartphones",
+    "price": 799,
+    "currency": "USD",
+    "url": "https://store.google.com/product/pixel_9",
+    "source": "Google Store Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "6.3-inch Actua OLED smartphone powered by Google Tensor G4 with Gemini AI and 7 years of software updates.",
+    "specifications": {
+      "Display": "6.3-inch Actua OLED (120Hz, up to 2,700 nits)",
+      "Processor": "Google Tensor G4",
+      "RAM": "12 GB",
+      "Storage": "128 GB / 256 GB",
+      "Rear Camera": "50 MP Main + 48 MP Ultra Wide",
+      "Battery": "4,700 mAh",
+      "OS": "Android 14 (7 years updates)"
+    },
+    "features": [
+      "120Hz Actua OLED",
+      "Gemini AI",
+      "7 Years Updates",
+      "Wireless Charging",
+      "IP68"
+    ],
+    "durability": "Gorilla Glass Victus 2 front/back, IP68 resistance",
+    "performance": "Optimized for on-device AI features and clean Pixel software experience.",
+    "advantages": [
+      "7 years of OS and security updates",
+      "Bright 120Hz OLED display",
+      "Strong computational photography"
+    ],
+    "disadvantages": [
+      "No dedicated telephoto lens",
+      "Tensor G4 trails Snapdragon 8 Elite in raw gaming"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Google Pixel 9 Pro",
+    "brand": "Google",
+    "category": "Smartphones",
+    "price": 999,
+    "currency": "USD",
+    "url": "https://store.google.com/product/pixel_9_pro",
+    "source": "Google Store Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Compact 6.3-inch pro Pixel featuring Super Actua LTPO display, 16 GB RAM, and triple rear cameras with 5x telephoto.",
+    "specifications": {
+      "Display": "6.3-inch Super Actua LTPO OLED (1-120Hz)",
+      "Processor": "Google Tensor G4",
+      "RAM": "16 GB",
+      "Storage": "128 GB / 256 GB / 512 GB / 1 TB",
+      "Rear Camera": "50 MP Main + 48 MP Ultra Wide + 48 MP 5x Telephoto",
+      "OS": "Android 14 (7 years updates)"
+    },
+    "features": [
+      "Super Actua LTPO",
+      "5x Telephoto",
+      "16 GB RAM",
+      "Gemini AI",
+      "7 Years Updates",
+      "IP68"
+    ],
+    "durability": "Gorilla Glass Victus 2, matte glass back, IP68",
+    "performance": "16 GB RAM supports heavy on-device AI and multitasking.",
+    "advantages": [
+      "Pro triple-camera system in compact 6.3-inch size",
+      "16 GB RAM",
+      "7 years of software support"
+    ],
+    "disadvantages": [
+      "Base tier starts at 128 GB",
+      "Slower peak gaming speeds than rival flagships"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Google Pixel 9a",
+    "brand": "Google",
+    "category": "Smartphones",
+    "price": 499,
+    "currency": "USD",
+    "url": "https://store.google.com/product/pixel_9a",
+    "source": "Google Store Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Value-focused Pixel smartphone featuring Tensor G4, 120Hz OLED screen, large 5,100 mAh battery, and 7 years of updates.",
+    "specifications": {
+      "Display": "6.3-inch FHD+ OLED (60-120Hz)",
+      "Processor": "Google Tensor G4",
+      "RAM": "8 GB",
+      "Storage": "128 GB / 256 GB",
+      "Rear Camera": "48 MP Main + 13 MP Ultra Wide",
+      "Battery": "5,100 mAh",
+      "OS": "Android 15 (7 years updates)"
+    },
+    "features": [
+      "120Hz OLED",
+      "5,100 mAh Battery",
+      "7 Years Updates",
+      "Gemini AI",
+      "Wireless Charging"
+    ],
+    "durability": "Water-resistant daily build",
+    "performance": "Flagship Tensor G4 chip at a mid-range price point.",
+    "advantages": [
+      "Strong value at $499",
+      "Large 5,100 mAh battery",
+      "7 years of Android updates"
+    ],
+    "disadvantages": [
+      "23W wired charging is relatively slow",
+      "No telephoto camera"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "OnePlus 13",
+    "brand": "OnePlus",
+    "category": "Smartphones",
+    "price": 899.99,
+    "currency": "USD",
+    "url": "https://www.oneplus.com/13",
+    "source": "OnePlus Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Flagship 6.82-inch Android phone with Snapdragon 8 Elite, 6,000 mAh Silicon-NanoStack battery, Hasselblad triple 50MP cameras, and IP68/IP69.",
+    "specifications": {
+      "Display": "6.82-inch ProXDR LTPO AMOLED (3168x1440, 1-120Hz)",
+      "Processor": "Snapdragon 8 Elite",
+      "RAM": "12 GB / 16 GB",
+      "Storage": "256 GB / 512 GB",
+      "Rear Camera": "50 MP Main + 50 MP Ultra Wide + 50 MP 3x Periscope (Hasselblad)",
+      "Battery": "6,000 mAh",
+      "OS": "OxygenOS 15 (Android 15)"
+    },
+    "features": [
+      "6,000 mAh Battery",
+      "Fast Wired & Wireless Charging",
+      "Hasselblad Camera",
+      "IP68/IP69",
+      "120Hz ProXDR"
+    ],
+    "durability": "IP68 and IP69 dust and high-pressure water resistance",
+    "performance": "High-end Snapdragon 8 Elite with large cooling chamber for gaming and multitasking.",
+    "advantages": [
+      "Massive 6,000 mAh battery",
+      "IP68/IP69 durability rating",
+      "Strong price-to-spec ratio"
+    ],
+    "disadvantages": [
+      "Large 6.82-inch footprint"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "OnePlus 13R",
+    "brand": "OnePlus",
+    "category": "Smartphones",
+    "price": 599.99,
+    "currency": "USD",
+    "url": "https://www.oneplus.com/13r",
+    "source": "OnePlus Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Upper mid-range smartphone combining Snapdragon 8 Gen 3, 6,000 mAh battery, 80W fast charging, and 1.5K 120Hz LTPO display.",
+    "specifications": {
+      "Display": "6.78-inch 1.5K ProXDR LTPO 4.1 AMOLED (120Hz)",
+      "Processor": "Snapdragon 8 Gen 3",
+      "RAM": "12 GB / 16 GB",
+      "Storage": "256 GB / 512 GB UFS 4.0",
+      "Rear Camera": "50 MP Main (OIS) + 50 MP 2x Telephoto + 8 MP Ultra Wide",
+      "Battery": "6,000 mAh",
+      "OS": "OxygenOS 15 (Android 15)"
+    },
+    "features": [
+      "80W SUPERVOOC Charging",
+      "6,000 mAh Battery",
+      "120Hz LTPO AMOLED",
+      "2x Telephoto",
+      "UFS 4.0"
+    ],
+    "durability": "",
+    "performance": "Previous-gen flagship Snapdragon 8 Gen 3 delivers fast gaming and daily smoothness.",
+    "advantages": [
+      "6,000 mAh battery with 80W charging",
+      "Flagship-grade processor at $599.99",
+      "Includes 2x telephoto lens"
+    ],
+    "disadvantages": [
+      "8 MP ultrawide sensor is modest",
+      "No wireless charging"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Xiaomi 15",
+    "brand": "Xiaomi",
+    "category": "Smartphones",
+    "price": 999,
+    "currency": "USD",
+    "url": "https://www.mi.com/global/product/xiaomi-15/",
+    "source": "Xiaomi Global Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Compact 6.36-inch flagship smartphone featuring Snapdragon 8 Elite, Leica triple 50MP cameras, 5,400 mAh battery, and 90W charging.",
+    "specifications": {
+      "Display": "6.36-inch 1.5K Flat LTPO AMOLED (120Hz, 3,200 nits peak)",
+      "Processor": "Snapdragon 8 Elite",
+      "RAM": "12 GB / 16 GB",
+      "Storage": "256 GB / 512 GB / 1 TB",
+      "Rear Camera": "50 MP Leica Main + 50 MP Floating Telephoto + 50 MP Ultra Wide",
+      "Battery": "5,400 mAh",
+      "OS": "Xiaomi HyperOS"
+    },
+    "features": [
+      "Leica Optics",
+      "90W Wired Charging",
+      "50W Wireless Charging",
+      "120Hz LTPO AMOLED"
+    ],
+    "durability": "",
+    "performance": "Flagship Snapdragon 8 Elite in a compact hand-friendly body.",
+    "advantages": [
+      "High-capacity 5,400 mAh battery in compact frame",
+      "90W wired & 50W wireless charging",
+      "Leica triple 50MP cameras"
+    ],
+    "disadvantages": [
+      "Limited official carrier availability in North America",
+      "Exact USD MSRP varies by region"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Samsung Galaxy A55 5G",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "price": null,
+    "currency": "USD",
+    "url": "https://www.samsung.com/global/galaxy/galaxy-a55-5g/",
+    "source": "Samsung Global Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Mid-range 6.6-inch Super AMOLED 120Hz smartphone with metal frame, IP67 resistance, and 5,000 mAh battery.",
+    "specifications": {
+      "Display": "6.6-inch FHD+ Super AMOLED (120Hz)",
+      "Processor": "Exynos 1480",
+      "RAM": "8 GB / 12 GB",
+      "Storage": "128 GB / 256 GB (microSD expandable)",
+      "Rear Camera": "50 MP Main (OIS) + 12 MP Ultra Wide + 5 MP Macro",
+      "Battery": "5,000 mAh"
+    },
+    "features": [
+      "120Hz Super AMOLED",
+      "microSD Expansion",
+      "IP67",
+      "Metal Frame"
+    ],
+    "durability": "IP67 dust and water resistance, Gorilla Glass Victus+",
+    "performance": "Balanced everyday performance for browsing, media, and social apps.",
+    "advantages": [
+      "Expandable microSD storage",
+      "Metal frame with IP67 rating"
+    ],
+    "disadvantages": [
+      "No telephoto camera",
+      "Not officially priced in US MSRP"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple MacBook Air 13-inch (M3)",
+    "brand": "Apple",
+    "category": "Laptops",
+    "price": 999,
+    "currency": "USD",
+    "url": "https://www.apple.com/macbook-air/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Fanless 13.6-inch ultraportable laptop with Apple M3 chip, 16 GB base unified memory, and up to 18 hours battery life.",
+    "specifications": {
+      "Display": "13.6-inch Liquid Retina (2560x1664, 500 nits)",
+      "Processor": "Apple M3 (8-core CPU, 8/10-core GPU)",
+      "RAM": "16 GB Unified Memory (up to 24 GB)",
+      "Storage": "256 GB / 512 GB SSD",
+      "Weight": "1.24 kg (2.7 lbs)"
+    },
+    "features": [
+      "Fanless Silent Design",
+      "MagSafe 3",
+      "Dual External Display Support",
+      "Wi-Fi 6E",
+      "Touch ID"
+    ],
+    "battery_life": "Up to 18 hours video playback",
+    "durability": "Recycled aluminum unibody enclosure",
+    "performance": "Silent, high-efficiency performance ideal for students, coding, and everyday creative tasks.",
+    "advantages": [
+      "All-day 18-hour battery life",
+      "Completely silent fanless build",
+      "16 GB unified memory standard"
+    ],
+    "disadvantages": [
+      "60Hz display",
+      "Only two Thunderbolt/USB4 ports"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple MacBook Air 15-inch (M3)",
+    "brand": "Apple",
+    "category": "Laptops",
+    "price": 1299,
+    "currency": "USD",
+    "url": "https://www.apple.com/macbook-air/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Thin, fanless 15.3-inch laptop featuring Apple M3 chip, expansive Liquid Retina screen, and six-speaker sound system.",
+    "specifications": {
+      "Display": "15.3-inch Liquid Retina (500 nits, True Tone)",
+      "Processor": "Apple M3 (8-core CPU, 10-core GPU)",
+      "RAM": "16 GB Unified Memory (up to 24 GB)",
+      "Storage": "256 GB / 512 GB SSD"
+    },
+    "features": [
+      "Fanless Silent Design",
+      "Six-Speaker Audio",
+      "MagSafe 3",
+      "Wi-Fi 6E",
+      "Touch ID"
+    ],
+    "battery_life": "Up to 18 hours video playback",
+    "durability": "Aluminum unibody enclosure",
+    "performance": "Fast everyday multitasking and media editing with spacious display.",
+    "advantages": [
+      "Expansive 15.3-inch display in thin form factor",
+      "Up to 18 hours battery",
+      "16 GB RAM standard"
+    ],
+    "disadvantages": [
+      "60Hz panel",
+      "Limited port selection"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple MacBook Pro 14-inch (M4)",
+    "brand": "Apple",
+    "category": "Laptops",
+    "price": 1599,
+    "currency": "USD",
+    "url": "https://www.apple.com/macbook-pro/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Pro 14.2-inch laptop with Apple M4 chip, 120Hz Liquid Retina XDR display, active cooling, and up to 24 hours battery life.",
+    "specifications": {
+      "Display": "14.2-inch Liquid Retina XDR (3024x1964, 120Hz ProMotion)",
+      "Processor": "Apple M4 (10-core CPU, 10-core GPU)",
+      "RAM": "16 GB Unified Memory",
+      "Storage": "512 GB SSD (up to 8 TB)",
+      "Weight": "1.55 kg (3.4 lbs)"
+    },
+    "features": [
+      "ProMotion 120Hz XDR",
+      "HDMI",
+      "SDXC Card Slot",
+      "Thunderbolt 4",
+      "MagSafe 3"
+    ],
+    "battery_life": "Up to 24 hours video streaming",
+    "durability": "Aluminum unibody chassis",
+    "performance": "High sustained performance for software engineering, 4K video, and 3D work.",
+    "advantages": [
+      "Outstanding 120Hz XDR display",
+      "Up to 24 hours battery life",
+      "Built-in HDMI and SDXC slot"
+    ],
+    "disadvantages": [
+      "Higher starting price than MacBook Air",
+      "Memory not user-upgradeable"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Dell XPS 13",
+    "brand": "Dell",
+    "category": "Laptops",
+    "price": 1299,
+    "currency": "USD",
+    "url": "https://www.dell.com/en-us/shop/dell-laptops/scr/laptops/appref=xps-product-line",
+    "source": "Dell Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Ultra-compact 13.4-inch premium ultrabook with machined aluminum build, edge-to-edge display, and long battery endurance.",
+    "specifications": {
+      "Display": "13.4-inch QHD+ / FHD+ (up to 120Hz, 500 nits)",
+      "Processor": "Intel Core Ultra Series",
+      "RAM": "16 GB / 32 GB LPDDR5X",
+      "Storage": "512 GB / 1 TB PCIe NVMe SSD",
+      "Weight": "Approx. 1.0\u20131.17 kg (2.2\u20132.6 lbs)"
+    },
+    "features": [
+      "Machined Aluminum Build",
+      "Compact Footprint",
+      "Fast Charging",
+      "Wi-Fi 7 / 6E"
+    ],
+    "battery_life": "Up to 20 hours video streaming",
+    "durability": "CNC-machined aluminum chassis",
+    "performance": "Responsive productivity and portability for travel and campus use.",
+    "advantages": [
+      "Very lightweight and portable",
+      "Long battery life",
+      "Sleek modern design"
+    ],
+    "disadvantages": [
+      "Minimal port selection",
+      "Exact pricing depends on configuration"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Dell XPS 14",
+    "brand": "Dell",
+    "category": "Laptops",
+    "price": 1499,
+    "currency": "USD",
+    "url": "https://www.dell.com/en-us/shop/dell-laptops/scr/laptops/appref=xps-product-line",
+    "source": "Dell Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "14.5-inch creator-oriented ultrabook offering Intel Core Ultra 7, optional 3.2K OLED touch display, and optional RTX 4050 graphics.",
+    "specifications": {
+      "Display": "14.5-inch up to 3.2K (3200x1800) OLED Touch 120Hz",
+      "Processor": "Intel Core Ultra 7",
+      "GPU": "Intel Arc or NVIDIA GeForce RTX 4050 (6 GB)",
+      "RAM": "16 GB / 32 GB LPDDR5X",
+      "Storage": "512 GB / 1 TB SSD"
+    },
+    "features": [
+      "3.2K OLED Option",
+      "Optional RTX 4050 GPU",
+      "CNC Aluminum",
+      "Thunderbolt 4"
+    ],
+    "durability": "CNC aluminum chassis with Gorilla Glass protection",
+    "performance": "Balances thin-and-light portability with optional GPU acceleration for creators.",
+    "advantages": [
+      "Vibrant 3.2K OLED 120Hz option",
+      "Optional discrete RTX graphics"
+    ],
+    "disadvantages": [
+      "Higher configurations exceed $2,000"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Dell Inspiron 14 Plus",
+    "brand": "Dell",
+    "category": "Laptops",
+    "price": null,
+    "currency": "USD",
+    "url": "https://www.dell.com/en-us/shop/dell-laptops/scr/laptops/appref=inspiron-product-line",
+    "source": "Dell Official Product Line",
+    "verified_date": "2026-12-27",
+    "description": "Everyday 14-inch productivity laptop designed for students and home offices with modern Core/Snapdragon configurations.",
+    "specifications": {
+      "Display": "14-inch 2.2K / QHD+ (varies by config)",
+      "RAM": "16 GB LPDDR5X",
+      "Storage": "512 GB / 1 TB SSD"
+    },
+    "features": [
+      "ExpressCharge",
+      "Fingerprint Reader",
+      "Wi-Fi 6E"
+    ],
+    "durability": "Aluminum exterior shell",
+    "performance": "Smooth office, coding, and multitasking performance.",
+    "advantages": [
+      "Balanced mainstream value",
+      "Practical port lineup"
+    ],
+    "disadvantages": [
+      "Exact specs and USD pricing vary by configuration"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "HP Spectre x360 14",
+    "brand": "HP",
+    "category": "Laptops",
+    "price": 1499.99,
+    "currency": "USD",
+    "url": "https://www.hp.com/us-en/laptops/2-in-1s/spectre-x360-14-convertible-laptop.html",
+    "source": "HP Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Premium 2-in-1 convertible laptop featuring Intel Core Ultra 7, 14-inch 2.8K OLED 120Hz touch display, and 9MP IR camera.",
+    "specifications": {
+      "Display": "14-inch 2.8K (2880x1800) OLED Touch 48-120Hz VRR",
+      "Processor": "Intel Core Ultra 7 155H",
+      "GPU": "Intel Arc Graphics",
+      "RAM": "16 GB / 32 GB LPDDR5x",
+      "Storage": "1 TB / 2 TB PCIe Gen4 NVMe SSD"
+    },
+    "features": [
+      "360-Degree Convertible Hinge",
+      "9MP IR AI Camera",
+      "Poly Studio Quad Speakers",
+      "OLED Touch",
+      "Thunderbolt 4"
+    ],
+    "durability": "CNC-machined aluminum convertible chassis",
+    "performance": "Intel Core Ultra 7 with built-in NPU handles creative multitasking and AI conferencing.",
+    "advantages": [
+      "Crisp 2.8K 120Hz OLED touchscreen",
+      "Strong 9MP webcam and quad speakers",
+      "Generous 1 TB base SSD"
+    ],
+    "disadvantages": [
+      "Reflective glass screen outdoors"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "HP Envy x360 14",
+    "brand": "HP",
+    "category": "Laptops",
+    "price": null,
+    "currency": "USD",
+    "url": "https://www.hp.com/us-en/laptops/2-in-1s/envy-x360-14-convertible-laptop.html",
+    "source": "HP Official Product Line",
+    "verified_date": "2026-12-27",
+    "description": "Mid-range 14-inch 2-in-1 convertible laptop suited for students, note-taking, and everyday productivity.",
+    "specifications": {
+      "Display": "14-inch Touch (OLED or IPS depending on configuration)",
+      "RAM": "16 GB",
+      "Storage": "512 GB / 1 TB SSD"
+    },
+    "features": [
+      "360-Degree Convertible",
+      "Touchscreen",
+      "Fast Charge",
+      "Webcam Privacy Shutter"
+    ],
+    "durability": "Aluminum hinge and chassis design",
+    "performance": "Capable everyday performance for study, web research, and media.",
+    "advantages": [
+      "Versatile convertible form factor",
+      "More affordable than Spectre lineup"
+    ],
+    "disadvantages": [
+      "Exact USD price varies by configuration"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Lenovo ThinkPad X1 Carbon Gen 12",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "price": 1700,
+    "currency": "USD",
+    "url": "https://www.lenovo.com/us/en/p/laptops/thinkpad/thinkpadx1/thinkpad-x1-carbon-gen-12-14-inch-intel/len101t0083",
+    "source": "Lenovo Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Enterprise-grade 14-inch carbon-fiber ultrabook weighing ~1.1 kg with Intel Core Ultra 7 and business security features.",
+    "specifications": {
+      "Display": "14-inch WUXGA (1920x1200) or 2.8K OLED 120Hz",
+      "Processor": "Intel Core Ultra 7 (155H / 155U)",
+      "RAM": "Up to 32 GB LPDDR5x",
+      "Storage": "512 GB / 1 TB PCIe Gen4 SSD",
+      "Weight": "1.1 kg (2.42 lbs)"
+    },
+    "features": [
+      "Carbon-Fiber Chassis",
+      "TrackPoint & Tactile Keyboard",
+      "Thunderbolt 4",
+      "IR Camera",
+      "Fingerprint Reader"
+    ],
+    "durability": "Carbon-fiber reinforced ultralight enterprise build",
+    "performance": "Quiet, dependable business performance for coding, analytics, and frequent travel.",
+    "advantages": [
+      "Ultra-lightweight 1.1 kg chassis",
+      "Renowned ThinkPad keyboard comfort",
+      "Strong enterprise durability"
+    ],
+    "disadvantages": [
+      "High list price",
+      "Soldered memory"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Lenovo Yoga 9i 2-in-1 (14-inch)",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "price": null,
+    "currency": "USD",
+    "url": "https://www.lenovo.com/us/en/c/laptops/yoga/",
+    "source": "Lenovo Official Product Line",
+    "verified_date": "2026-12-27",
+    "description": "Premium 14-inch 2-in-1 convertible laptop featuring rotating soundbar hinge and high-resolution OLED display options.",
+    "specifications": {
+      "Display": "14-inch OLED Touch",
+      "RAM": "16 GB / 32 GB LPDDR5X",
+      "Storage": "512 GB / 1 TB SSD"
+    },
+    "features": [
+      "360-Degree Rotating Soundbar Hinge",
+      "Stylus Support",
+      "OLED Touch",
+      "Thunderbolt 4"
+    ],
+    "durability": "CNC aluminum chassis",
+    "performance": "Strong multimedia and creative productivity performance.",
+    "advantages": [
+      "Immersive rotating soundbar speakers",
+      "Flexible 2-in-1 design"
+    ],
+    "disadvantages": [
+      "Exact configuration price varies"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "ASUS Zenbook S 14",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "price": 1399,
+    "currency": "USD",
+    "url": "https://www.asus.com/laptops/for-home/zenbook/asus-zenbook-s-14-ux5406/",
+    "source": "ASUS Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Slim 1.1 cm Ceraluminum 14-inch laptop with 3K 120Hz Lumina OLED touchscreen and up to 32 GB LPDDR5X memory.",
+    "specifications": {
+      "Display": "14-inch 3K (2880x1800) Lumina OLED Touch 120Hz",
+      "Processor": "Intel Core Ultra Series (Lunar Lake)",
+      "RAM": "Up to 32 GB LPDDR5X",
+      "Storage": "512 GB / 1 TB PCIe 4.0 SSD",
+      "Weight": "1.2 kg (2.6 lbs)"
+    },
+    "features": [
+      "Ceraluminum Hybrid Chassis",
+      "3K 120Hz OLED",
+      "1.1 cm Ultra-Thin",
+      "NPU AI Acceleration"
+    ],
+    "durability": "Ceramic-aluminum (Ceraluminum) scratch-resistant lid",
+    "performance": "Efficient Copilot+ PC performance suited for coding, writing, and travel.",
+    "advantages": [
+      "Very thin and lightweight (1.2 kg)",
+      "Vivid 3K 120Hz OLED display",
+      "Distinctive durable Ceraluminum finish"
+    ],
+    "disadvantages": [
+      "Integrated graphics limit heavy AAA gaming"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "ASUS ROG Zephyrus G14",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "price": 1599,
+    "currency": "USD",
+    "url": "https://rog.asus.com/laptops/rog-zephyrus/rog-zephyrus-g14-2024/",
+    "source": "ASUS ROG Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Compact 14-inch gaming and creator laptop with AMD Ryzen 9 processor, NVIDIA RTX 4060/4070 graphics, and CNC aluminum build.",
+    "specifications": {
+      "Display": "14-inch 3K OLED 120Hz",
+      "Processor": "AMD Ryzen 9 8945HS",
+      "GPU": "NVIDIA GeForce RTX 4060 / 4070",
+      "RAM": "16 GB / 32 GB LPDDR5X",
+      "Storage": "1 TB / 2 TB PCIe Gen4 NVMe SSD"
+    },
+    "features": [
+      "Dedicated RTX GPU",
+      "120Hz OLED Display",
+      "CNC Aluminum Chassis",
+      "Slash Lighting"
+    ],
+    "durability": "CNC-milled aluminum enclosure",
+    "performance": "Strong gaming and GPU-accelerated video/3D rendering in a portable 14-inch chassis.",
+    "advantages": [
+      "Rare balance of 14-inch portability and RTX gaming power",
+      "Color-accurate OLED display",
+      "1 TB base SSD"
+    ],
+    "disadvantages": [
+      "Soldered LPDDR5X memory",
+      "Fan noise noticeable under gaming load"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "Headphones/Earbuds",
+    "price": 399.99,
+    "currency": "USD",
+    "url": "https://electronics.sony.com/audio/headphones/headband/p/wh1000xm5-b",
+    "source": "Sony Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Flagship over-ear wireless noise-canceling headphones with eight microphones, dual processors, and multipoint Bluetooth.",
+    "specifications": {
+      "Form Factor": "Over-ear closed-back",
+      "Noise Cancellation": "Active (dual processors, 8 microphones)",
+      "Connectivity": "Bluetooth multipoint, 3.5mm audio"
+    },
+    "features": [
+      "Active Noise Cancellation",
+      "Multipoint Bluetooth",
+      "Speak-to-Chat",
+      "Fast Charging",
+      "Carrying Case"
+    ],
+    "battery_life": "Up to 30 hours with ANC on",
+    "performance": "Industry-leading noise cancellation and clear call pickup.",
+    "advantages": [
+      "Top-class active noise cancellation",
+      "Lightweight comfortable earcups",
+      "Strong microphone clarity"
+    ],
+    "disadvantages": [
+      "Does not fold flat like XM4",
+      "No official IP water resistance rating"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Sony WF-1000XM5",
+    "brand": "Sony",
+    "category": "Headphones/Earbuds",
+    "price": 299.99,
+    "currency": "USD",
+    "url": "https://electronics.sony.com/audio/headphones/truly-wireless/p/wf1000xm5-b",
+    "source": "Sony Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Compact flagship true wireless earbuds offering strong ANC, high-resolution LDAC audio, and wireless charging case.",
+    "specifications": {
+      "Form Factor": "True wireless in-ear",
+      "Noise Cancellation": "Active",
+      "Water Resistance": "IPX4 (earbuds)"
+    },
+    "features": [
+      "Active Noise Cancellation",
+      "LDAC Hi-Res Audio",
+      "Multipoint Bluetooth",
+      "IPX4",
+      "Wireless Charging Case"
+    ],
+    "performance": "Detailed sound quality and compact noise-canceling performance.",
+    "advantages": [
+      "Compact lightweight design",
+      "High-resolution wireless codec support (LDAC)",
+      "Strong ANC"
+    ],
+    "disadvantages": [
+      "Premium earbud price",
+      "Foam ear tips require periodic replacement"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Sony WH-CH720N",
+    "brand": "Sony",
+    "category": "Headphones/Earbuds",
+    "price": 179.99,
+    "currency": "USD",
+    "url": "https://electronics.sony.com/audio/headphones/headband/p/whch720n-b",
+    "source": "Sony Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Lightweight mid-range over-ear wireless headphones with Sony V1 processor active noise cancellation.",
+    "specifications": {
+      "Form Factor": "Over-ear wireless",
+      "Noise Cancellation": "Active (Integrated Processor V1)",
+      "Connectivity": "Bluetooth multipoint, 3.5mm wired"
+    },
+    "features": [
+      "Active Noise Cancellation",
+      "Multipoint Bluetooth",
+      "Lightweight Build",
+      "Fast Charging"
+    ],
+    "battery_life": "Up to 35 hours with ANC on",
+    "performance": "Solid everyday ANC and comfortable all-day listening for commuting and study.",
+    "advantages": [
+      "Lightweight and comfortable",
+      "Long 35-hour ANC battery",
+      "Much lower MSRP than WH-1000XM5"
+    ],
+    "disadvantages": [
+      "Plastic build feels less premium",
+      "Does not include a hard carrying case"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple AirPods Pro 2",
+    "brand": "Apple",
+    "category": "Headphones/Earbuds",
+    "price": 249,
+    "currency": "USD",
+    "url": "https://www.apple.com/airpods-pro/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "True wireless earbuds powered by Apple H2 chip with Adaptive Audio, USB-C MagSafe case, and IP54 dust/water resistance.",
+    "specifications": {
+      "Form Factor": "True wireless in-ear",
+      "Chip": "Apple H2",
+      "Charging": "USB-C / MagSafe",
+      "Water Resistance": "IP54 (earbuds and case)"
+    },
+    "features": [
+      "Active Noise Cancellation",
+      "Adaptive Audio",
+      "Transparency Mode",
+      "Spatial Audio",
+      "IP54",
+      "USB-C MagSafe"
+    ],
+    "durability": "IP54 dust, sweat, and water resistance",
+    "performance": "Seamless switching across Apple devices with strong ANC and natural Transparency mode.",
+    "advantages": [
+      "Excellent Transparency mode",
+      "Tight Apple ecosystem integration",
+      "IP54 rating including case"
+    ],
+    "disadvantages": [
+      "Full features require Apple devices"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple AirPods 4 with Active Noise Cancellation",
+    "brand": "Apple",
+    "category": "Headphones/Earbuds",
+    "price": 179,
+    "currency": "USD",
+    "url": "https://www.apple.com/airpods-4/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Open-ear wireless earbuds with Apple H2 chip bringing active noise cancellation to a non-silicone-tip design.",
+    "specifications": {
+      "Form Factor": "Open-ear true wireless",
+      "Chip": "Apple H2",
+      "Charging": "USB-C wireless case"
+    },
+    "features": [
+      "Active Noise Cancellation",
+      "Transparency Mode",
+      "Spatial Audio",
+      "USB-C Case"
+    ],
+    "performance": "Comfortable open fit for users who dislike in-ear silicone tips.",
+    "advantages": [
+      "Lower price than AirPods Pro 2",
+      "Comfortable open-ear fit with ANC"
+    ],
+    "disadvantages": [
+      "Less passive isolation than sealed silicone-tip earbuds"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Samsung Galaxy Buds3 Pro",
+    "brand": "Samsung",
+    "category": "Headphones/Earbuds",
+    "price": 249.99,
+    "currency": "USD",
+    "url": "https://www.samsung.com/us/mobile-audio/galaxy-buds3-pro/",
+    "source": "Samsung Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Flagship Galaxy wireless earbuds with stem design, dual drivers, adaptive noise cancellation, and Blade Lights.",
+    "specifications": {
+      "Form Factor": "True wireless in-ear",
+      "Noise Cancellation": "Adaptive Active"
+    },
+    "features": [
+      "Adaptive ANC",
+      "Galaxy AI Interpreter Mode",
+      "Wireless Charging",
+      "Dual Drivers"
+    ],
+    "performance": "Crisp high-resolution audio optimized for Samsung Galaxy smartphones.",
+    "advantages": [
+      "Strong integration with Galaxy devices",
+      "Adaptive noise control"
+    ],
+    "disadvantages": [
+      "Some advanced audio features require Galaxy phones"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Google Pixel Buds Pro 2",
+    "brand": "Google",
+    "category": "Headphones/Earbuds",
+    "price": 229,
+    "currency": "USD",
+    "url": "https://store.google.com/product/pixel_buds_pro_2",
+    "source": "Google Store Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Lightweight true wireless earbuds powered by Google Tensor A1 chip with Silent Seal ANC and Gemini Live support.",
+    "specifications": {
+      "Form Factor": "True wireless in-ear",
+      "Chip": "Google Tensor A1"
+    },
+    "features": [
+      "Active Noise Cancellation",
+      "Conversation Detection",
+      "Multipoint Bluetooth",
+      "Gemini Integration"
+    ],
+    "performance": "Responsive Android pairing and effective noise cancellation.",
+    "advantages": [
+      "Very compact comfortable fit",
+      "Dedicated Tensor A1 audio chip"
+    ],
+    "disadvantages": [
+      "Best tailored for Android/Pixel users"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "JBL Tour One M2",
+    "brand": "JBL",
+    "category": "Headphones/Earbuds",
+    "price": 299.95,
+    "currency": "USD",
+    "url": "https://www.jbl.com/over-ear-headphones/TOURONEM2.html",
+    "source": "JBL Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Premium over-ear wireless headphones with True Adaptive Noise Cancelling, foldable design, and Smart Talk.",
+    "specifications": {
+      "Form Factor": "Over-ear foldable",
+      "Noise Cancellation": "True Adaptive ANC"
+    },
+    "features": [
+      "True Adaptive ANC",
+      "Foldable Design",
+      "Multipoint Bluetooth",
+      "Smart Talk"
+    ],
+    "performance": "Strong travel comfort with rich JBL sound tuning and foldable portability.",
+    "advantages": [
+      "Folds compactly into carrying case",
+      "More affordable than flagship Sony/Bose models"
+    ],
+    "disadvantages": [
+      "ANC slightly trails class-leading flagships"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "JBL Live 770NC",
+    "brand": "JBL",
+    "category": "Headphones/Earbuds",
+    "price": 149.95,
+    "currency": "USD",
+    "url": "https://www.jbl.com/over-ear-headphones/LIVE770NC.html",
+    "source": "JBL Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Mid-range over-ear wireless headphones featuring True Adaptive Noise Cancelling, multipoint connection, and spatial sound.",
+    "specifications": {
+      "Form Factor": "Over-ear wireless",
+      "Noise Cancellation": "True Adaptive ANC"
+    },
+    "features": [
+      "Adaptive ANC",
+      "Multipoint Bluetooth",
+      "Spatial Sound",
+      "Fast Charging"
+    ],
+    "performance": "Balanced everyday listening with energetic bass profile.",
+    "advantages": [
+      "Strong price-to-feature ratio under $150",
+      "Multipoint pairing support"
+    ],
+    "disadvantages": [
+      "Bulky compared to compact earbuds"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "JBL Tune 770NC",
+    "brand": "JBL",
+    "category": "Headphones/Earbuds",
+    "price": 129.95,
+    "currency": "USD",
+    "url": "https://www.jbl.com/over-ear-headphones/TUNE770NC.html",
+    "source": "JBL Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Budget-friendly over-ear headphones delivering JBL Pure Bass sound, adaptive noise canceling, and lightweight foldable build.",
+    "specifications": {
+      "Form Factor": "Over-ear foldable wireless",
+      "Noise Cancellation": "Adaptive ANC"
+    },
+    "features": [
+      "Adaptive ANC",
+      "JBL Pure Bass",
+      "Multipoint Bluetooth",
+      "Foldable Design"
+    ],
+    "performance": "Solid value wireless headphones for students and commuters.",
+    "advantages": [
+      "Affordable entry MSRP",
+      "Lightweight foldable form factor"
+    ],
+    "disadvantages": [
+      "Basic materials compared to Tour series"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple iPad Air 11-inch (M2)",
+    "brand": "Apple",
+    "category": "Tablets",
+    "price": 599,
+    "currency": "USD",
+    "url": "https://www.apple.com/ipad-air/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Versatile 11-inch tablet powered by Apple M2 with landscape front camera and Apple Pencil Pro support.",
+    "specifications": {
+      "Display": "11-inch Liquid Retina IPS (60Hz)",
+      "Processor": "Apple M2",
+      "Storage": "128 GB / 256 GB / 512 GB / 1 TB"
+    },
+    "features": [
+      "Apple Pencil Pro Support",
+      "Landscape Camera",
+      "USB-C",
+      "Touch ID"
+    ],
+    "performance": "Fast M2 chip handles note-taking, multitasking, and creative apps effortlessly.",
+    "advantages": [
+      "Strong M2 performance for $599",
+      "Supports Apple Pencil Pro"
+    ],
+    "disadvantages": [
+      "60Hz LCD rather than 120Hz OLED"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple iPad Pro 11-inch (M4)",
+    "brand": "Apple",
+    "category": "Tablets",
+    "price": 999,
+    "currency": "USD",
+    "url": "https://www.apple.com/ipad-pro/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Ultra-thin professional tablet with Tandem OLED Ultra Retina XDR display, 120Hz ProMotion, and Apple M4 silicon.",
+    "specifications": {
+      "Display": "11-inch Ultra Retina XDR Tandem OLED (120Hz ProMotion)",
+      "Processor": "Apple M4",
+      "Storage": "256 GB / 512 GB / 1 TB / 2 TB"
+    },
+    "features": [
+      "Tandem OLED",
+      "ProMotion 120Hz",
+      "Face ID",
+      "Thunderbolt / USB 4",
+      "Apple Pencil Pro Support"
+    ],
+    "performance": "Desktop-class M4 performance for pro illustration, CAD, and video workflows.",
+    "advantages": [
+      "Class-leading Tandem OLED display",
+      "Extremely thin lightweight chassis",
+      "M4 chip performance"
+    ],
+    "disadvantages": [
+      "Expensive once keyboard and stylus are added"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple iPad mini (A17 Pro)",
+    "brand": "Apple",
+    "category": "Tablets",
+    "price": null,
+    "currency": "USD",
+    "url": "https://www.apple.com/ipad-mini/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Compact 8.3-inch portable tablet upgraded with A17 Pro silicon and Apple Pencil Pro support.",
+    "specifications": {
+      "Display": "8.3-inch Liquid Retina",
+      "Processor": "Apple A17 Pro"
+    },
+    "features": [
+      "Compact 8.3-inch Form Factor",
+      "Apple Pencil Pro Support",
+      "Touch ID",
+      "USB-C"
+    ],
+    "performance": "Fast one-handed tablet ideal for reading, field notes, and mobile gaming.",
+    "advantages": [
+      "Highly portable size",
+      "Strong A17 Pro performance"
+    ],
+    "disadvantages": [
+      "Small screen limits split-screen multitasking"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Samsung Galaxy Tab S10+",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "price": 999,
+    "currency": "USD",
+    "url": "https://www.samsung.com/us/tablets/galaxy-tab-s10/",
+    "source": "Samsung Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "12.4-inch premium Android tablet with anti-reflective AMOLED display, included S Pen, and Galaxy AI tools.",
+    "specifications": {
+      "Display": "12.4-inch Dynamic AMOLED 2X (120Hz)",
+      "Included Accessory": "S Pen"
+    },
+    "features": [
+      "S Pen Included",
+      "120Hz AMOLED",
+      "Galaxy AI",
+      "Samsung DeX"
+    ],
+    "durability": "Enhanced Armor Aluminum frame",
+    "performance": "Smooth productivity tablet with desktop-like DeX mode.",
+    "advantages": [
+      "S Pen included in the box",
+      "Vibrant 120Hz AMOLED screen"
+    ],
+    "disadvantages": [
+      "Premium pricing comparable to laptops"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Samsung Galaxy Tab S10 Ultra",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "price": 1199,
+    "currency": "USD",
+    "url": "https://www.samsung.com/us/tablets/galaxy-tab-s10/",
+    "source": "Samsung Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Expansive 14.6-inch flagship Android tablet with included S Pen, anti-reflective AMOLED screen, and desktop-class multitasking.",
+    "specifications": {
+      "Display": "14.6-inch Dynamic AMOLED 2X (120Hz)",
+      "Included Accessory": "S Pen"
+    },
+    "features": [
+      "14.6-inch AMOLED",
+      "S Pen Included",
+      "Samsung DeX",
+      "Galaxy AI"
+    ],
+    "performance": "Large-canvas media, drawing, and multi-window workstation tablet.",
+    "advantages": [
+      "Massive laptop-sized 14.6-inch AMOLED display",
+      "S Pen included"
+    ],
+    "disadvantages": [
+      "Large size reduces casual handheld portability",
+      "High starting price"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Samsung Galaxy Tab S9 FE",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "price": 449,
+    "currency": "USD",
+    "url": "https://www.samsung.com/us/tablets/galaxy-tab-s9-fe/",
+    "source": "Samsung Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Student-friendly 10.9-inch Android tablet featuring an included S Pen and IP68 water/dust resistance.",
+    "specifications": {
+      "Display": "10.9-inch LCD (90Hz)",
+      "Included Accessory": "S Pen"
+    },
+    "features": [
+      "S Pen Included",
+      "IP68 Water Resistance",
+      "90Hz Display",
+      "microSD Support"
+    ],
+    "durability": "IP68 water and dust resistant build",
+    "performance": "Great value for lecture notes, PDF reading, and media streaming.",
+    "advantages": [
+      "S Pen included at $449",
+      "Rare IP68 durability for a tablet"
+    ],
+    "disadvantages": [
+      "LCD panel instead of OLED",
+      "Modest processor for heavy 3D gaming"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Lenovo Tab P12",
+    "brand": "Lenovo",
+    "category": "Tablets",
+    "price": 399.99,
+    "currency": "USD",
+    "url": "https://www.lenovo.com/us/en/c/tablets/",
+    "source": "Lenovo Official Product Line",
+    "verified_date": "2026-12-27",
+    "description": "Large 12.7-inch 3K entertainment and study tablet often bundled with stylus/keyboard options.",
+    "specifications": {
+      "Display": "12.7-inch 3K LCD"
+    },
+    "features": [
+      "Large 12.7-inch Screen",
+      "Stylus Support",
+      "Quad Speakers"
+    ],
+    "performance": "Suited for streaming, split-screen study, and web browsing.",
+    "advantages": [
+      "Spacious 3K display at budget-friendly MSRP"
+    ],
+    "disadvantages": [
+      "LCD panel rather than AMOLED"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Xiaomi Pad 7",
+    "brand": "Xiaomi",
+    "category": "Tablets",
+    "price": null,
+    "currency": "USD",
+    "url": "https://www.mi.com/global/product/xiaomi-pad-7/",
+    "source": "Xiaomi Global Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "11.2-inch 3.2K 144Hz tablet powered by Snapdragon 7+ Gen 3 with 8,850 mAh battery and 45W fast charging.",
+    "specifications": {
+      "Display": "11.2-inch 3.2K IPS LCD (3200x2136, 144Hz, 3:2)",
+      "Processor": "Snapdragon 7+ Gen 3",
+      "RAM": "8 GB / 12 GB LPDDR5X",
+      "Storage": "128 GB / 256 GB",
+      "Battery": "8,850 mAh",
+      "OS": "Xiaomi HyperOS 2 (Android 15)"
+    },
+    "features": [
+      "144Hz 3.2K Display",
+      "45W Fast Charging",
+      "8,850 mAh Battery",
+      "3:2 Aspect Ratio"
+    ],
+    "performance": "Strong mid-range tablet performance for study and entertainment.",
+    "advantages": [
+      "Sharp 144Hz 3.2K screen",
+      "Large 8,850 mAh battery with 45W charging"
+    ],
+    "disadvantages": [
+      "Limited official US distribution"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple Watch Series 10",
+    "brand": "Apple",
+    "category": "Smartwatches",
+    "price": 399,
+    "currency": "USD",
+    "url": "https://www.apple.com/apple-watch-series-10/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Thinnest Apple Watch featuring wide-angle OLED display, sleep apnea notifications, ECG, and water temperature sensing.",
+    "specifications": {
+      "Case Sizes": "42mm / 46mm",
+      "Display": "Wide-angle Always-On OLED"
+    },
+    "features": [
+      "Always-On Wide-Angle OLED",
+      "ECG",
+      "Sleep Tracking",
+      "Fast Charging",
+      "Swimproof"
+    ],
+    "performance": "Comprehensive health tracking and responsive watchOS ecosystem.",
+    "advantages": [
+      "Slimmest Series design with largest screen area",
+      "Rich health and safety sensor suite"
+    ],
+    "disadvantages": [
+      "Requires iPhone",
+      "Multi-day battery still shorter than rugged sports watches"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple Watch Ultra 2",
+    "brand": "Apple",
+    "category": "Smartwatches",
+    "price": 799,
+    "currency": "USD",
+    "url": "https://www.apple.com/apple-watch-ultra-2/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Rugged 49mm titanium smartwatch engineered for outdoor sports, diving, precision dual-frequency GPS, and extended battery.",
+    "specifications": {
+      "Case Size": "49mm Titanium"
+    },
+    "features": [
+      "Titanium Case",
+      "Dual-Frequency GPS",
+      "Action Button",
+      "Dive-Ready",
+      "Extended Battery"
+    ],
+    "durability": "Rugged titanium case with flat sapphire front crystal",
+    "performance": "Built for endurance athletes, hikers, and divers in the Apple ecosystem.",
+    "advantages": [
+      "Rugged titanium durability",
+      "Longer battery life than Series 10",
+      "Accurate outdoor GPS"
+    ],
+    "disadvantages": [
+      "High $799 MSRP",
+      "Large 49mm case",
+      "Requires iPhone"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple Watch SE (2nd Gen)",
+    "brand": "Apple",
+    "category": "Smartwatches",
+    "price": 249,
+    "currency": "USD",
+    "url": "https://www.apple.com/apple-watch-se/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Affordable Apple Watch delivering core fitness tracking, crash detection, and seamless iPhone notifications.",
+    "specifications": {
+      "Connectivity": "GPS ($249) / GPS + Cellular ($299)"
+    },
+    "features": [
+      "Heart Rate Tracking",
+      "Crash Detection",
+      "Swimproof",
+      "watchOS Apps"
+    ],
+    "performance": "Smooth everyday fitness and notification experience at an entry price.",
+    "advantages": [
+      "Accessible $249 starting price",
+      "Core safety and fitness tracking"
+    ],
+    "disadvantages": [
+      "No Always-On display",
+      "Lacks ECG and blood oxygen sensors",
+      "Requires iPhone"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Samsung Galaxy Watch7",
+    "brand": "Samsung",
+    "category": "Smartwatches",
+    "price": 299.99,
+    "currency": "USD",
+    "url": "https://www.samsung.com/us/watches/galaxy-watch7/",
+    "source": "Samsung Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Everyday Wear OS smartwatch with BioActive sensor tracking, Energy Score insights, and dual-frequency GPS.",
+    "specifications": {
+      "Case Size": "40mm (starting tier)",
+      "OS": "Wear OS (Galaxy Watch UI)"
+    },
+    "features": [
+      "BioActive Health Sensor",
+      "Energy Score",
+      "Sleep Tracking",
+      "GPS"
+    ],
+    "performance": "Responsive Android smartwatch tailored for wellness and daily workouts.",
+    "advantages": [
+      "Competitive $299.99 MSRP",
+      "Comprehensive wellness tracking"
+    ],
+    "disadvantages": [
+      "Some health features require Samsung phones"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Samsung Galaxy Watch Ultra",
+    "brand": "Samsung",
+    "category": "Smartwatches",
+    "price": 649.99,
+    "currency": "USD",
+    "url": "https://www.samsung.com/us/watches/galaxy-watch-ultra/",
+    "source": "Samsung Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Rugged 47mm titanium LTE smartwatch with sapphire crystal glass, 10 ATM rating, BioActive sensor, and Quick Button.",
+    "specifications": {
+      "Case Size": "47mm Titanium",
+      "Display": "1.47-inch Super AMOLED",
+      "Connectivity": "LTE",
+      "OS": "Wear OS 5"
+    },
+    "features": [
+      "Titanium Chassis",
+      "Sapphire Crystal",
+      "10 ATM / IP68",
+      "Quick Button",
+      "ECG & Body Composition",
+      "LTE"
+    ],
+    "durability": "Titanium case, sapphire glass, 10 ATM and IP68 water resistance",
+    "performance": "Flagship Android outdoor smartwatch built for harsh environments.",
+    "advantages": [
+      "Very durable titanium + sapphire build",
+      "LTE connectivity included",
+      "Rich BioActive health metrics"
+    ],
+    "disadvantages": [
+      "High $649.99 price",
+      "Bulky cushion-shaped case"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Google Pixel Watch 3",
+    "brand": "Google",
+    "category": "Smartwatches",
+    "price": 349.99,
+    "currency": "USD",
+    "url": "https://store.google.com/product/pixel_watch_3",
+    "source": "Google Store Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Sleek Wear OS 5 smartwatch available in 41mm and 45mm sizes with 2,000-nit Actua AMOLED display and Fitbit training tools.",
+    "specifications": {
+      "Case Sizes": "41mm / 45mm",
+      "Display": "Actua AMOLED (up to 2,000 nits)",
+      "Processor": "Snapdragon W5 Gen 1 + Cortex-M33 co-processor",
+      "RAM": "2 GB",
+      "Storage": "32 GB eMMC",
+      "Battery": "307 mAh (41mm) / 420 mAh (45mm)",
+      "OS": "Wear OS 5"
+    },
+    "features": [
+      "Daily Readiness Score",
+      "Cardio Load",
+      "ECG & SpO2",
+      "Loss of Pulse Detection",
+      "2,000-nit Display"
+    ],
+    "performance": "Bright, fluid smartwatch pairing deep Fitbit analytics with Google apps.",
+    "advantages": [
+      "Bright 2,000-nit Actua display",
+      "Two case sizes (41mm & 45mm)",
+      "Advanced running/readiness metrics"
+    ],
+    "disadvantages": [
+      "Android only",
+      "Higher tier required for 45mm / LTE"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "OnePlus Watch 2",
+    "brand": "OnePlus",
+    "category": "Smartwatches",
+    "price": 299.99,
+    "currency": "USD",
+    "url": "https://www.oneplus.com/oneplus-watch-2",
+    "source": "OnePlus Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Stainless steel Wear OS smartwatch with Dual-Engine architecture delivering up to 100 hours battery life in Smart Mode.",
+    "specifications": {
+      "Display": "1.43-inch AMOLED (466x466)",
+      "Processor": "Snapdragon W5 Gen 1 + BES2700 efficiency chip",
+      "RAM": "2 GB",
+      "Storage": "32 GB",
+      "Battery": "500 mAh"
+    },
+    "features": [
+      "Dual-Engine Architecture",
+      "Stainless Steel Chassis",
+      "Sapphire Crystal",
+      "VOOC Fast Charging",
+      "Wear OS"
+    ],
+    "battery_life": "Up to 100 hours (Smart Mode)",
+    "durability": "Stainless steel case with sapphire crystal cover",
+    "performance": "Multi-day Wear OS endurance without sacrificing core smart apps.",
+    "advantages": [
+      "Up to 100-hour battery life in Smart Mode",
+      "Sapphire crystal + steel build at $299.99"
+    ],
+    "disadvantages": [
+      "No LTE option",
+      "Larger single case size"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Apple iPhone 15",
+    "brand": "Apple",
+    "category": "Smartphones",
+    "price": 799,
+    "currency": "USD",
+    "url": "https://www.apple.com/iphone-15/",
+    "source": "Apple Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "6.1-inch Super Retina XDR OLED smartphone with Dynamic Island, Apple A16 Bionic chip, 48MP main camera, and USB-C.",
+    "specifications": {
+      "Display": "6.1-inch Super Retina XDR OLED (60Hz)",
+      "Processor": "Apple A16 Bionic",
+      "RAM": "6 GB",
+      "Storage": "128 GB / 256 GB / 512 GB",
+      "Rear Camera": "48 MP Main (2x telephoto crop) + 12 MP Ultra Wide",
+      "Battery": "3,349 mAh"
+    },
+    "features": [
+      "Dynamic Island",
+      "USB-C",
+      "48 MP Main Camera",
+      "MagSafe"
+    ],
+    "durability": "Ceramic Shield front glass, aluminum frame",
+    "performance": "Capable everyday speed and efficient photography with A16 Bionic.",
+    "advantages": [
+      "48 MP camera with optical-quality 2x crop",
+      "USB-C charging port",
+      "Bright OLED screen"
+    ],
+    "disadvantages": [
+      "60Hz display refresh rate",
+      "6 GB RAM"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Samsung Galaxy S24",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "price": 799,
+    "currency": "USD",
+    "url": "https://www.samsung.com/us/smartphones/galaxy-s24/",
+    "source": "Samsung Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Compact 6.2-inch Android flagship featuring Snapdragon 8 Gen 3, 1-120Hz Dynamic AMOLED 2X display, and 3x optical telephoto.",
+    "specifications": {
+      "Display": "6.2-inch Dynamic AMOLED 2X (1-120Hz)",
+      "Processor": "Snapdragon 8 Gen 3",
+      "RAM": "8 GB",
+      "Storage": "128 GB / 256 GB",
+      "Rear Camera": "50 MP Main (OIS) + 10 MP 3x Telephoto + 12 MP Ultra Wide",
+      "Battery": "4,000 mAh"
+    },
+    "features": [
+      "120Hz LTPO AMOLED",
+      "3x Optical Telephoto",
+      "Wireless Charging",
+      "25W Wired Charging"
+    ],
+    "durability": "Armor Aluminum frame",
+    "performance": "Fast Snapdragon 8 Gen 3 performance in a pocketable frame.",
+    "advantages": [
+      "Compact flagship size",
+      "120Hz adaptive OLED display",
+      "Dedicated 3x zoom lens"
+    ],
+    "disadvantages": [
+      "8 GB RAM on base model",
+      "25W charging speed"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Samsung Galaxy S24 FE",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "price": 649.99,
+    "currency": "USD",
+    "url": "https://www.samsung.com/us/smartphones/galaxy-s24-fe/",
+    "source": "Samsung Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "6.7-inch Fan Edition Galaxy smartphone with Exynos 2400e, 120Hz Dynamic AMOLED 2X screen, 4,700 mAh battery, and 3x telephoto.",
+    "specifications": {
+      "Display": "6.7-inch Dynamic AMOLED 2X (120Hz)",
+      "Processor": "Samsung Exynos 2400e",
+      "RAM": "8 GB",
+      "Storage": "128 GB / 256 GB",
+      "Rear Camera": "50 MP Main (OIS) + 8 MP 3x Telephoto + 12 MP Ultra Wide",
+      "Battery": "4,700 mAh"
+    },
+    "features": [
+      "120Hz AMOLED",
+      "3x Optical Telephoto",
+      "Galaxy AI",
+      "25W Wired Charging"
+    ],
+    "durability": "",
+    "performance": "Brings Galaxy AI and triple-camera versatility to a lower starting price.",
+    "advantages": [
+      "Includes 3x telephoto at $649.99",
+      "Large 6.7-inch 120Hz AMOLED screen"
+    ],
+    "disadvantages": [
+      "25W wired charging limit",
+      "8 GB RAM"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "OnePlus 12",
+    "brand": "OnePlus",
+    "category": "Smartphones",
+    "price": 799,
+    "currency": "USD",
+    "url": "https://www.oneplus.com/12",
+    "source": "OnePlus Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "6.82-inch 2K 120Hz LTPO flagship with Snapdragon 8 Gen 3, 5,400 mAh battery, 80W wired / 50W wireless charging, and 3x periscope camera.",
+    "specifications": {
+      "Display": "6.82-inch 2K LTPO AMOLED (1-120Hz, Dolby Vision)",
+      "Processor": "Snapdragon 8 Gen 3",
+      "RAM": "12 GB / 16 GB",
+      "Storage": "256 GB / 512 GB",
+      "Rear Camera": "50 MP Main (Sony LYT-808, OIS) + 64 MP 3x Periscope + 48 MP Ultra Wide",
+      "Battery": "5,400 mAh"
+    },
+    "features": [
+      "80W Wired Charging",
+      "50W Wireless Charging",
+      "3x Periscope Telephoto",
+      "Dolby Vision"
+    ],
+    "durability": "",
+    "performance": "Flagship Snapdragon 8 Gen 3 with rapid charging and strong thermal efficiency.",
+    "advantages": [
+      "256 GB base storage at $799",
+      "5,400 mAh battery with 80W wired and 50W wireless charging",
+      "Versatile triple camera with 64MP periscope"
+    ],
+    "disadvantages": [
+      "Large curved-screen body"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Xiaomi 14T",
+    "brand": "Xiaomi",
+    "category": "Smartphones",
+    "price": 549,
+    "currency": "USD",
+    "url": "https://www.mi.com/global/product/xiaomi-14t/",
+    "source": "Xiaomi Global Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "6.67-inch 144Hz AMOLED smartphone featuring MediaTek Dimensity 8300-Ultra, 50MP main and telephoto cameras, and 67W charging.",
+    "specifications": {
+      "Display": "6.67-inch AMOLED (144Hz, 4,000 nits peak)",
+      "Processor": "MediaTek Dimensity 8300-Ultra",
+      "RAM": "12 GB",
+      "Storage": "256 GB / 512 GB",
+      "Rear Camera": "50 MP Main (Sony IMX906, OIS) + 50 MP Telephoto + 12 MP Ultra Wide",
+      "Battery": "5,000 mAh"
+    },
+    "features": [
+      "144Hz AMOLED",
+      "67W Wired Charging",
+      "50 MP Telephoto"
+    ],
+    "durability": "",
+    "performance": "Strong upper mid-range gaming and camera versatility.",
+    "advantages": [
+      "Bright 144Hz display",
+      "12 GB RAM and 256 GB base storage",
+      "67W fast charging"
+    ],
+    "disadvantages": [
+      "Limited official US carrier availability"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Google Pixel 8a",
+    "brand": "Google",
+    "category": "Smartphones",
+    "price": 499,
+    "currency": "USD",
+    "url": "https://store.google.com/product/pixel_8a",
+    "source": "Google Store Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Compact 6.1-inch 120Hz OLED smartphone with Google Tensor G3, Titan M2 security chip, 64MP main camera, and Qi wireless charging.",
+    "specifications": {
+      "Display": "6.1-inch OLED (60-120Hz)",
+      "Processor": "Google Tensor G3",
+      "RAM": "8 GB",
+      "Storage": "128 GB / 256 GB",
+      "Rear Camera": "64 MP Main (OIS) + 13 MP Ultra Wide",
+      "Battery": "4,492 mAh"
+    },
+    "features": [
+      "120Hz OLED",
+      "Qi Wireless Charging",
+      "Titan M2 Security"
+    ],
+    "durability": "",
+    "performance": "Reliable compact daily performer with Pixel AI features.",
+    "advantages": [
+      "Compact 6.1-inch size at $499",
+      "120Hz OLED display",
+      "Includes wireless charging"
+    ],
+    "disadvantages": [
+      "18W wired charging is slow",
+      "No telephoto camera"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Dell Latitude 7450",
+    "brand": "Dell",
+    "category": "Laptops",
+    "price": 1150,
+    "currency": "USD",
+    "url": "https://www.dell.com/en-us/shop/dell-laptops/latitude-7450-laptop/spd/latitude-14-7450-2-in-1-laptop",
+    "source": "Dell Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Enterprise 14-inch business laptop with Intel Core Ultra vPro processors, anti-glare display options, and corporate security features.",
+    "specifications": {
+      "Display": "14-inch FHD+ / QHD+ IPS Anti-Glare",
+      "Processor": "Intel Core Ultra 5 / Ultra 7 vPro",
+      "RAM": "16 GB / 32 GB LPDDR5x",
+      "Storage": "Up to 1 TB NVMe SSD"
+    },
+    "features": [
+      "Intel vPro Manageability",
+      "Smart Card Option",
+      "Fingerprint Reader",
+      "Anti-Glare Display"
+    ],
+    "durability": "Enterprise business-grade construction",
+    "performance": "Reliable productivity and security for corporate and university workloads.",
+    "advantages": [
+      "Strong business security options",
+      "Anti-glare 14-inch display"
+    ],
+    "disadvantages": [
+      "Enterprise pricing varies significantly by configuration"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "Sony LinkBuds Fit",
+    "brand": "Sony",
+    "category": "Headphones/Earbuds",
+    "price": 179,
+    "currency": "USD",
+    "url": "https://electronics.sony.com/audio/headphones/truly-wireless/p/wfls910n-b",
+    "source": "Sony Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "Secure-fitting wireless earbuds with Bluetooth multipoint, LDAC support, IPX4 water resistance, and compact charging case.",
+    "specifications": {
+      "Form Factor": "True wireless in-ear",
+      "Connectivity": "Bluetooth multipoint, LDAC",
+      "Water Resistance": "IPX4"
+    },
+    "features": [
+      "Multipoint Bluetooth",
+      "LDAC Audio",
+      "IPX4 Water Resistance",
+      "Compact Fit"
+    ],
+    "battery_life": "Up to 5.5 hours earbuds (20+ hours with case)",
+    "durability": "IPX4 sweat and splash resistance",
+    "performance": "Lightweight everyday wireless earbuds suited for commuting and workouts.",
+    "advantages": [
+      "Secure lightweight fit",
+      "LDAC and multipoint support",
+      "IPX4 splash resistance"
+    ],
+    "disadvantages": [
+      "Shorter single-charge battery life than flagship models"
+    ],
+    "reviews": [],
+    "rating": null
+  },
+  {
+    "name": "JBL Live Beam 3",
+    "brand": "JBL",
+    "category": "Headphones/Earbuds",
+    "price": 149,
+    "currency": "USD",
+    "url": "https://www.jbl.com/wireless-earbuds/LIVE-BEAM-3.html",
+    "source": "JBL Official Specifications",
+    "verified_date": "2026-12-27",
+    "description": "True wireless earbuds with Smart Charging Touch Display Case, True Adaptive ANC, 10mm drivers, and IP55 resistance.",
+    "specifications": {
+      "Form Factor": "True wireless in-ear",
+      "Drivers": "10mm dynamic",
+      "Noise Cancellation": "True Adaptive ANC",
+      "Water Resistance": "IP55"
+    },
+    "features": [
+      "Smart Touch Display Case",
+      "True Adaptive ANC",
+      "Hi-Res Audio Wireless",
+      "Spatial Sound",
+      "IP55",
+      "Wireless Charging"
+    ],
+    "battery_life": "Up to 12 hours earbuds + 36 hours case (48 hours total)",
+    "durability": "IP55 dust and water resistance",
+    "performance": "Standout battery endurance with on-case media and EQ touch controls.",
+    "advantages": [
+      "48-hour total battery life",
+      "Unique Smart Charging touch screen case",
+      "IP55 dust and water resistance"
+    ],
+    "disadvantages": [
+      "Slightly bulkier charging case than minimal cases"
+    ],
+    "reviews": [],
+    "rating": null
+  }
+]

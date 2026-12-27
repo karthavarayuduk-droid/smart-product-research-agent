@@ -1,0 +1,15 @@
+# Prometheus scrape configuration for Smart Product Research and Comparison Agent
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: "smart-product-research-backend"
+    metrics_path: "/metrics"
+    static_configs:
+      # Use host.docker.internal when running Prometheus in Docker/Docker Compose on Windows/macOS.
+      # For a native Prometheus binary on the same host, use "localhost:8000".
+      - targets: ["host.docker.internal:8000"]
+        labels:
+          service: "fastapi-backend"
+          environment: "development"

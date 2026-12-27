@@ -1,0 +1,180 @@
+[
+  {
+    "name": "AeroBook Pro 14",
+    "brand": "AeroTech",
+    "category": "Laptop",
+    "price": 1299.0,
+    "currency": "USD",
+    "description": "Ultra-portable 14-inch laptop designed for professionals and graduate students needing all-day battery life and crisp OLED display.",
+    "specifications": {
+      "Processor": "Core Ultra 7 155H",
+      "RAM": "16 GB LPDDR5X",
+      "Storage": "512 GB NVMe SSD",
+      "Display": "14-inch 2.8K OLED 120Hz",
+      "Weight": "1.28 kg",
+      "OS": "Windows 11 Pro"
+    },
+    "features": ["OLED Display", "Thunderbolt 4", "Backlit Keyboard", "Fingerprint Reader", "Wi-Fi 6E", "Fast Charging"],
+    "performance": "Strong multi-core productivity and light photo/video editing performance; integrated graphics are not ideal for heavy 3D AAA gaming.",
+    "durability": "CNC anodized aluminum chassis with MIL-STD-810H durability testing.",
+    "battery_life": "Up to 14 hours of mixed office and web browsing.",
+    "advantages": ["Lightweight aluminum build", "Vivid 120Hz OLED screen", "Long all-day battery life", "Fast charging via USB-C"],
+    "disadvantages": ["Soldered RAM (not upgradeable)", "Integrated GPU limits modern gaming", "Slightly warm under sustained load"],
+    "reviews": [
+      "Battery easily lasts my full workday and the OLED display makes text super sharp.",
+      "Build quality feels very solid and lightweight for commuting to campus every day.",
+      "Great for coding and multitasking, though fans spin up audibly during heavy video exports.",
+      "Disappointed that the RAM cannot be upgraded later, and it struggles on demanding 3D games.",
+      "Keyboard is comfortable for long typing sessions. Webcam quality is decent for video calls."
+    ],
+    "rating": 4.5,
+    "source": "Sample Dataset (Demo)"
+  },
+  {
+    "name": "ApexForce G15 Gaming",
+    "brand": "ApexWare",
+    "category": "Laptop",
+    "price": 1499.0,
+    "currency": "USD",
+    "description": "High-performance 15.6-inch gaming and creator laptop with dedicated RTX graphics, high refresh rate display, and dual-fan cooling.",
+    "specifications": {
+      "Processor": "Ryzen 7 8845HS",
+      "RAM": "32 GB DDR5",
+      "Storage": "1 TB NVMe SSD",
+      "Display": "15.6-inch QHD IPS 165Hz",
+      "Weight": "2.35 kg",
+      "GPU": "RTX 4070 8GB"
+    },
+    "features": ["Dedicated GPU", "165Hz Display", "Upgradeable RAM", "Dual NVMe Slots", "RGB Keyboard", "Wi-Fi 6E"],
+    "performance": "Excellent gaming frame rates at 1440p and fast GPU-accelerated 3D rendering and video editing.",
+    "durability": "Reinforced polycarbonate lid with aluminum palm rest; sturdy hinge design.",
+    "battery_life": "Up to 5 hours on light use; around 1.5 hours while gaming.",
+    "advantages": ["High-end RTX 4070 performance", "32 GB upgradeable RAM", "1 TB fast storage", "Smooth 165Hz QHD screen"],
+    "disadvantages": ["Heavy to carry daily", "Short battery life unplugged", "Loud cooling fans during gaming"],
+    "reviews": [
+      "Runs modern games smoothly at 1440p and handles Blender rendering remarkably fast.",
+      "Love having 32 GB RAM and an extra SSD slot for future upgrades.",
+      "Battery drains in under two hours while gaming, so you must keep the heavy charger handy.",
+      "Too heavy for carrying around university all day, and fan noise is noticeable under load.",
+      "Good value for the GPU specs, screen colors are accurate for editing."
+    ],
+    "rating": 4.4,
+    "source": "Sample Dataset (Demo)"
+  },
+  {
+    "name": "CampusLite 14 Essential",
+    "brand": "NovaBook",
+    "category": "Laptop",
+    "price": 649.0,
+    "currency": "USD",
+    "description": "Affordable everyday laptop built for students, web research, document writing, and streaming.",
+    "specifications": {
+      "Processor": "Core i5-1335U",
+      "RAM": "8 GB DDR4",
+      "Storage": "256 GB NVMe SSD",
+      "Display": "14-inch FHD IPS 60Hz",
+      "Weight": "1.45 kg",
+      "OS": "Windows 11 Home"
+    },
+    "features": ["Fast Charging", "Full-size HDMI", "USB-C", "Privacy Webcam Shutter"],
+    "performance": "Smooth for web browsing, office apps, and streaming; slows down with many heavy apps open simultaneously.",
+    "durability": "Matte plastic chassis; decent for careful daily backpack use.",
+    "battery_life": "Up to 10 hours of typical study use.",
+    "advantages": ["Budget-friendly price", "Good battery life for classes", "Solid port selection including HDMI"],
+    "disadvantages": ["Only 8 GB RAM limits heavy multitasking", "Plastic build feels less premium", "Dim screen outdoors"],
+    "reviews": [
+      "Fantastic budget laptop for college essays, Zoom lectures, and note-taking.",
+      "Battery easily covers a full day of classes without needing an outlet.",
+      "Noticeable lag when keeping 30 browser tabs and spreadsheets open at once.",
+      "Screen is okay indoors, but glare makes it difficult to read outside.",
+      "Average speakers, otherwise great price-to-utility ratio for students."
+    ],
+    "rating": 4.1,
+    "source": "Sample Dataset (Demo)"
+  },
+  {
+    "name": "WorkShield X1 Business",
+    "brand": "Vanguard",
+    "category": "Laptop",
+    "price": 1749.0,
+    "currency": "USD",
+    "description": "Enterprise-grade ultrabook focused on extreme durability, security features, keyboard comfort, and quiet operation.",
+    "specifications": {
+      "Processor": "Core Ultra 7 165U",
+      "RAM": "32 GB LPDDR5X",
+      "Storage": "1 TB NVMe SSD",
+      "Display": "14-inch WUXGA Anti-Glare IPS",
+      "Weight": "1.12 kg",
+      "OS": "Windows 11 Pro"
+    },
+    "features": ["Spill-Resistant Keyboard", "Fingerprint Reader", "IR Camera", "Thunderbolt 4", "LTE Optional", "Fast Charging"],
+    "performance": "Quiet and reliable for heavy spreadsheets, software development, and executive multitasking; not designed for gaming.",
+    "durability": "Carbon-fiber reinforced magnesium chassis passing 12 MIL-STD-810H tests.",
+    "battery_life": "Up to 15 hours of office productivity.",
+    "advantages": ["Ultra-lightweight at 1.12 kg", "Industry-leading keyboard and durability", "32 GB RAM and 1 TB SSD", "Anti-glare display for bright offices"],
+    "disadvantages": ["High price point", "60Hz display lacks high refresh rate", "No dedicated GPU"],
+    "reviews": [
+      "Best keyboard I have ever typed on, and the anti-glare screen is ideal for travel.",
+      "Extremely light and tough; survived months of weekly flights without a scratch.",
+      "Expensive compared to consumer laptops with similar CPU speeds.",
+      "Whisper quiet even during video calls and heavy Excel workloads.",
+      "Solid battery life, rarely need to pull out the charger before evening."
+    ],
+    "rating": 4.7,
+    "source": "Sample Dataset (Demo)"
+  },
+  {
+    "name": "SoundWave ANC Pro",
+    "brand": "AcoustiQ",
+    "category": "Headphones",
+    "price": 299.0,
+    "currency": "USD",
+    "description": "Over-ear wireless headphones with adaptive active noise cancellation, multipoint Bluetooth, and plush memory foam earcups.",
+    "specifications": {
+      "Driver": "40mm Dynamic",
+      "Bluetooth": "5.3",
+      "Weight": "254 g",
+      "Charging": "USB-C"
+    },
+    "features": ["Active Noise Cancellation", "Multipoint Bluetooth", "Transparency Mode", "Fast Charging", "Foldable Design"],
+    "performance": "Strong ANC blocks airplane and office noise effectively; balanced warm sound signature.",
+    "durability": "Reinforced steel headband slider with replaceable ear pads.",
+    "battery_life": "Up to 35 hours with ANC on; 50 hours off.",
+    "advantages": ["Excellent noise cancellation", "Long 35-hour ANC battery", "Comfortable for multi-hour flights"],
+    "disadvantages": ["No IPX water resistance rating", "Slightly bulky carrying case"],
+    "reviews": [
+      "Noise cancellation makes commuting on the train almost silent.",
+      "Very comfortable for wearing 6 hours straight at my desk.",
+      "Bass is slightly emphasized out of the box, easy to tweak in the equalizer.",
+      "Wish it had sweat resistance for gym workouts."
+    ],
+    "rating": 4.6,
+    "source": "Sample Dataset (Demo)"
+  },
+  {
+    "name": "EchoBuds Lite Wireless",
+    "brand": "AcoustiQ",
+    "category": "Headphones",
+    "price": 89.0,
+    "currency": "USD",
+    "description": "Compact everyday wireless earbuds with IPX4 splash resistance and clear call microphones.",
+    "specifications": {
+      "Bluetooth": "5.2",
+      "Water Resistance": "IPX4",
+      "Charging": "USB-C"
+    },
+    "features": ["IPX4 Water Resistance", "Touch Controls", "Fast Charging"],
+    "performance": "Clear vocal clarity for calls and podcasts; moderate passive noise isolation.",
+    "durability": "Splash-resistant housing suitable for commuting and light workouts.",
+    "battery_life": null,
+    "advantages": ["Affordable price", "Compact pocket-friendly case", "Water resistant"],
+    "disadvantages": ["No active noise cancellation", "Battery specs not provided in listing"],
+    "reviews": [
+      "Great budget earbuds for podcasts and quick phone calls.",
+      "Fits comfortably during jogging and light rain.",
+      "Audio drops briefly in crowded stations, and there is no real ANC."
+    ],
+    "rating": 4.0,
+    "source": "Sample Dataset (Demo)"
+  }
+]
