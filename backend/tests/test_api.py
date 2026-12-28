@@ -515,7 +515,7 @@ def test_active_users_tracking_and_expiry_and_process_metrics(auth_client_a, mon
     assert PROCESS_COLLECTOR in REGISTRY._collector_to_names
 
 
-def test_login_immediately_records_active_user(auth_client_a, monkeypatch):
+def test_login_immediately_records_active_user(auth_client_a, test_run_id: str, monkeypatch):
     from app.services import monitoring_service
 
     with monitoring_service._active_users_lock:
@@ -524,26 +524,70 @@ def test_login_immediately_records_active_user(auth_client_a, monkeypatch):
 
     test_token = "unit-test-metrics-token-placeholder"
     monkeypatch.setattr(settings, "prometheus_metrics_token", test_token)
+    auth_headers = {"Authorization": f"Bearer {test_token}"}
 
-    with TestClient(app) as c:
+    # Ensure second test user exists for multi-user test (cleaned up by module fixture)
+    email_b = f"pytest_user_b_{test_run_id}@example.com"
+    pw_b = "SecondUserStrong!2"
+
+    with TestClient(app) as c_a1, TestClient(app) as c_a2, TestClient(app) as c_b:
+        c_b.post("/auth/signup", json={"email": email_b, "password": pw_b, "confirm_password": pw_b})
+
         # Failed login must NOT increment spra_active_users
-        bad = c.post(
+        bad = c_a1.post(
             "/auth/login",
             json={"email": auth_client_a["email"], "password": "WrongPassword!99"},
         )
         assert bad.status_code == 401
-        m_after_fail = c.get("/metrics", headers={"Authorization": f"Bearer {test_token}"})
+        m_after_fail = c_a1.get("/metrics", headers=auth_headers)
         assert m_after_fail.status_code == 200
         assert "spra_active_users 0.0" in m_after_fail.text
 
-        # Successful login must IMMEDIATELY increment spra_active_users without another API call
-        ok = c.post(
+        # Successful login (User A session 1) immediately increments spra_active_users to 1
+        ok_a1 = c_a1.post(
             "/auth/login",
             json={"email": auth_client_a["email"], "password": auth_client_a["password"]},
         )
-        assert ok.status_code == 200
-        m_after_login = c.get("/metrics", headers={"Authorization": f"Bearer {test_token}"})
-        assert m_after_login.status_code == 200
-        assert "spra_active_users 1.0" in m_after_login.text
-        assert auth_client_a["email"] not in m_after_login.text
-        assert auth_client_a["user_id"] not in m_after_login.text
+        assert ok_a1.status_code == 200
+        m_a1 = c_a1.get("/metrics", headers=auth_headers)
+        assert m_a1.status_code == 200
+        assert "spra_active_users 1.0" in m_a1.text
+
+        # Second session for the SAME user keeps unique active user count at 1
+        ok_a2 = c_a2.post(
+            "/auth/login",
+            json={"email": auth_client_a["email"], "password": auth_client_a["password"]},
+        )
+        assert ok_a2.status_code == 200
+        m_a2 = c_a2.get("/metrics", headers=auth_headers)
+        assert "spra_active_users 1.0" in m_a2.text
+
+        # Second distinct user logging in increments count to 2
+        ok_b = c_b.post("/auth/login", json={"email": email_b, "password": pw_b})
+        assert ok_b.status_code == 200
+        m_b = c_b.get("/metrics", headers=auth_headers)
+        assert "spra_active_users 2.0" in m_b.text
+
+        # Logging out User A session 1 must NOT remove User A session 2 (count stays 2)
+        assert c_a1.post("/auth/logout").status_code == 200
+        m_after_a1_out = c_a2.get("/metrics", headers=auth_headers)
+        assert "spra_active_users 2.0" in m_after_a1_out.text
+
+        # Repeated logout on already-logged-out session is a safe no-op
+        assert c_a1.post("/auth/logout").status_code == 200
+        assert "spra_active_users 2.0" in c_a2.get("/metrics", headers=auth_headers).text
+
+        # Logging out User A session 2 immediately decrements count to 1
+        assert c_a2.post("/auth/logout").status_code == 200
+        assert "spra_active_users 1.0" in c_b.get("/metrics", headers=auth_headers).text
+
+        # Logging out User B immediately decrements count to 0
+        assert c_b.post("/auth/logout").status_code == 200
+        m_final = c_b.get("/metrics", headers=auth_headers)
+        assert "spra_active_users 0.0" in m_final.text
+
+        # Verify zero PII, user IDs, or tokens appear in /metrics
+        assert [ln for ln in m_final.text.splitlines() if ln.startswith("spra_active_users")] == ["spra_active_users 0.0"]
+        assert auth_client_a["email"] not in m_final.text
+        assert auth_client_a["user_id"] not in m_final.text
+        assert email_b not in m_final.text

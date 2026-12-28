@@ -58,7 +58,8 @@ except Exception as exc:  # pragma: no cover
 
 ACTIVE_USERS_WINDOW_SECONDS = 300  # 5 minutes
 _active_users_lock = threading.Lock()
-_active_users: Dict[str, float] = {}
+# Maps user_id -> {session_id: last_seen_monotonic_ts}. Never exposed as Prometheus labels.
+_active_users: Dict[str, Dict[str, float]] = {}
 
 
 # --- Langfuse Setup ---
@@ -119,40 +120,72 @@ def set_indexed_products_count(count: int) -> None:
         pass
 
 
+def _sync_active_users_gauge(count: int) -> None:
+    if PROMETHEUS_AVAILABLE and settings.enable_prometheus:
+        try:
+            ACTIVE_USERS_GAUGE.set(count)
+        except Exception:
+            pass
+
+
 def _prune_active_users_locked(now: float) -> int:
     cutoff = now - ACTIVE_USERS_WINDOW_SECONDS
-    expired = [uid for uid, last_seen in _active_users.items() if last_seen <= cutoff]
-    for uid in expired:
+    empty_users = []
+    for uid, sessions in _active_users.items():
+        expired_sids = [sid for sid, last_seen in sessions.items() if last_seen <= cutoff]
+        for sid in expired_sids:
+            sessions.pop(sid, None)
+        if not sessions:
+            empty_users.append(uid)
+    for uid in empty_users:
         _active_users.pop(uid, None)
     return len(_active_users)
 
 
-def record_active_user(user_id: str, now: Optional[float] = None) -> int:
-    """Record an authenticated user as active in memory (never exposed as a metric label)."""
+def record_active_user(
+    user_id: str,
+    session_id: Optional[str] = None,
+    now: Optional[float] = None,
+) -> int:
+    """Record an authenticated user session as active (never exposed as a metric label)."""
     if not user_id:
         return refresh_active_users(now=now)
     ts = time.monotonic() if now is None else now
+    sid = str(session_id) if session_id else "__default__"
     with _active_users_lock:
-        _active_users[str(user_id)] = ts
+        _active_users.setdefault(str(user_id), {})[sid] = ts
         count = _prune_active_users_locked(ts)
-    if PROMETHEUS_AVAILABLE and settings.enable_prometheus:
-        try:
-            ACTIVE_USERS_GAUGE.set(count)
-        except Exception:
-            pass
+    _sync_active_users_gauge(count)
+    return count
+
+
+def remove_active_user(
+    user_id: str,
+    session_id: Optional[str] = None,
+    now: Optional[float] = None,
+) -> int:
+    """Remove an active session (or all sessions) for a user on logout."""
+    ts = time.monotonic() if now is None else now
+    with _active_users_lock:
+        uid = str(user_id) if user_id else ""
+        if uid and uid in _active_users:
+            if session_id:
+                _active_users[uid].pop(str(session_id), None)
+                if not _active_users[uid]:
+                    _active_users.pop(uid, None)
+            else:
+                _active_users.pop(uid, None)
+        count = _prune_active_users_locked(ts)
+    _sync_active_users_gauge(count)
     return count
 
 
 def refresh_active_users(now: Optional[float] = None) -> int:
-    """Prune expired active users (>5 min idle) and sync the spra_active_users gauge."""
+    """Prune expired active sessions (>5 min idle) and sync the spra_active_users gauge."""
     ts = time.monotonic() if now is None else now
     with _active_users_lock:
         count = _prune_active_users_locked(ts)
-    if PROMETHEUS_AVAILABLE and settings.enable_prometheus:
-        try:
-            ACTIVE_USERS_GAUGE.set(count)
-        except Exception:
-            pass
+    _sync_active_users_gauge(count)
     return count
 
 

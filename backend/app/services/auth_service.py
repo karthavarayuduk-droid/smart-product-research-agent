@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import hashlib
 import logging
 import re
+import uuid
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, Optional
 
@@ -14,7 +16,7 @@ from fastapi import HTTPException, Request, Response, status
 
 from app.config import settings
 from app.services.db_service import db_service
-from app.services.monitoring_service import record_active_user
+from app.services.monitoring_service import record_active_user, remove_active_user
 
 logger = logging.getLogger(__name__)
 
@@ -68,10 +70,16 @@ def create_access_token(user_id: str, email: str, expires_delta: Optional[timede
         "sub": user_id,
         "email": normalize_email(email),
         "type": "access",
+        "jti": uuid.uuid4().hex,
         "iat": int(now.timestamp()),
         "exp": int(expire.timestamp()),
     }
     return jwt.encode(payload, secret, algorithm=settings.jwt_algorithm)
+
+
+def get_session_id(token: str) -> str:
+    """Return an opaque SHA-256 hash of a session token (never exposes the raw token)."""
+    return hashlib.sha256(token.encode("utf-8")).hexdigest()
 
 
 def decode_access_token(token: str) -> Dict[str, Any]:
@@ -147,6 +155,20 @@ def _extract_token(request: Request) -> Optional[str]:
     return None
 
 
+def remove_active_session_from_request(request: Request) -> None:
+    """Best-effort removal of the caller's active session during logout."""
+    token = _extract_token(request)
+    if not token:
+        return
+    try:
+        payload = decode_access_token(token)
+    except HTTPException:
+        return
+    user_id = payload.get("sub")
+    if user_id:
+        remove_active_user(str(user_id), session_id=get_session_id(token))
+
+
 def get_current_user(request: Request) -> Dict[str, Any]:
     """Validate the session JWT and return the authenticated user document (without password_hash)."""
     if not db_service.is_connected:
@@ -177,5 +199,5 @@ def get_current_user(request: Request) -> Dict[str, Any]:
             detail="Session is no longer valid. Please log in again.",
         )
 
-    record_active_user(user["id"])
+    record_active_user(user["id"], session_id=get_session_id(token))
     return serialize_user(user)

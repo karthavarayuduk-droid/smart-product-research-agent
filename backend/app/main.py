@@ -37,8 +37,10 @@ from app.services.auth_service import (
     clear_auth_cookie,
     create_access_token,
     get_current_user,
+    get_session_id,
     hash_password,
     password_needs_rehash,
+    remove_active_session_from_request,
     serialize_user,
     set_auth_cookie,
     validate_email_format,
@@ -245,7 +247,7 @@ def login(payload: LoginRequest, response: Response) -> AuthResponse:
 
     token = create_access_token(user_id=user["id"], email=user["email"])
     set_auth_cookie(response, token)
-    record_active_user(user["id"])
+    record_active_user(user["id"], session_id=get_session_id(token))
     return AuthResponse(
         user=UserPublic(**serialize_user(user)),
         message="Logged in successfully.",
@@ -253,7 +255,8 @@ def login(payload: LoginRequest, response: Response) -> AuthResponse:
 
 
 @app.post("/auth/logout", tags=["Authentication"])
-def logout(response: Response) -> Dict[str, str]:
+def logout(request: Request, response: Response) -> Dict[str, str]:
+    remove_active_session_from_request(request)
     clear_auth_cookie(response)
     return {"message": "Logged out successfully."}
 
