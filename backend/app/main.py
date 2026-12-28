@@ -57,6 +57,7 @@ from app.services.faiss_service import vector_service
 from app.services.monitoring_service import (
     get_metrics_payload,
     get_monitoring_status,
+    record_active_user,
     record_http_metric,
 )
 from app.services.scraper_service import fetch_product_metadata
@@ -244,6 +245,7 @@ def login(payload: LoginRequest, response: Response) -> AuthResponse:
 
     token = create_access_token(user_id=user["id"], email=user["email"])
     set_auth_cookie(response, token)
+    record_active_user(user["id"])
     return AuthResponse(
         user=UserPublic(**serialize_user(user)),
         message="Logged in successfully.",

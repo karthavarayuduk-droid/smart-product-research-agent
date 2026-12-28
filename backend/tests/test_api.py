@@ -513,3 +513,37 @@ def test_active_users_tracking_and_expiry_and_process_metrics(auth_client_a, mon
     # Verify built-in PROCESS_COLLECTOR is registered (emits process_cpu_seconds_total &
     # process_resident_memory_bytes on Linux/Render without duplicate custom metrics)
     assert PROCESS_COLLECTOR in REGISTRY._collector_to_names
+
+
+def test_login_immediately_records_active_user(auth_client_a, monkeypatch):
+    from app.services import monitoring_service
+
+    with monitoring_service._active_users_lock:
+        monitoring_service._active_users.clear()
+    monitoring_service.refresh_active_users()
+
+    test_token = "unit-test-metrics-token-placeholder"
+    monkeypatch.setattr(settings, "prometheus_metrics_token", test_token)
+
+    with TestClient(app) as c:
+        # Failed login must NOT increment spra_active_users
+        bad = c.post(
+            "/auth/login",
+            json={"email": auth_client_a["email"], "password": "WrongPassword!99"},
+        )
+        assert bad.status_code == 401
+        m_after_fail = c.get("/metrics", headers={"Authorization": f"Bearer {test_token}"})
+        assert m_after_fail.status_code == 200
+        assert "spra_active_users 0.0" in m_after_fail.text
+
+        # Successful login must IMMEDIATELY increment spra_active_users without another API call
+        ok = c.post(
+            "/auth/login",
+            json={"email": auth_client_a["email"], "password": auth_client_a["password"]},
+        )
+        assert ok.status_code == 200
+        m_after_login = c.get("/metrics", headers={"Authorization": f"Bearer {test_token}"})
+        assert m_after_login.status_code == 200
+        assert "spra_active_users 1.0" in m_after_login.text
+        assert auth_client_a["email"] not in m_after_login.text
+        assert auth_client_a["user_id"] not in m_after_login.text
