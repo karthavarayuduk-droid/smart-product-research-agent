@@ -460,3 +460,56 @@ def test_cors_preflight_for_production_vercel_origin():
         assert actual.status_code == 200
         assert actual.headers.get("access-control-allow-origin") == prod_origin
         assert actual.headers.get("access-control-allow-credentials") == "true"
+
+
+def test_active_users_tracking_and_expiry_and_process_metrics(auth_client_a, monkeypatch):
+    from prometheus_client import PROCESS_COLLECTOR, REGISTRY
+    from app.services import monitoring_service
+
+    # Reset in-memory active user tracker for deterministic assertions
+    with monitoring_service._active_users_lock:
+        monitoring_service._active_users.clear()
+    monitoring_service.refresh_active_users(now=1000.0)
+
+    # Counting unique users & expiry after 5 minutes (300s)
+    assert monitoring_service.record_active_user("user-alpha", now=1000.0) == 1
+    assert monitoring_service.record_active_user("user-alpha", now=1050.0) == 1
+    assert monitoring_service.record_active_user("user-beta", now=1100.0) == 2
+    # Still within 5 minutes for both
+    assert monitoring_service.refresh_active_users(now=1300.0) == 2
+    # user-alpha expires at 1050 + 300 = 1350; user-beta remains active until 1400
+    assert monitoring_service.refresh_active_users(now=1351.0) == 1
+    # Both expired
+    assert monitoring_service.refresh_active_users(now=1401.0) == 0
+
+    # Reset and verify unauthenticated requests do not increment spra_active_users
+    with monitoring_service._active_users_lock:
+        monitoring_service._active_users.clear()
+    monitoring_service.refresh_active_users()
+
+    test_token = "unit-test-metrics-token-placeholder"
+    monkeypatch.setattr(settings, "prometheus_metrics_token", test_token)
+
+    with TestClient(app) as anon:
+        anon.get("/health")
+        anon.get("/products")  # 401 unauthenticated
+        m_anon = anon.get("/metrics", headers={"Authorization": f"Bearer {test_token}"})
+        assert m_anon.status_code == 200
+        assert "spra_active_users 0.0" in m_anon.text
+
+    # Authenticated request from auth_client_a increments spra_active_users to 1
+    c: TestClient = auth_client_a["client"]
+    assert c.get("/auth/me").status_code == 200
+    m_auth = c.get("/metrics", headers={"Authorization": f"Bearer {test_token}"})
+    assert m_auth.status_code == 200
+    assert "spra_active_users 1.0" in m_auth.text
+
+    # Ensure zero PII / user identifiers appear as Prometheus labels on spra_active_users
+    active_lines = [ln for ln in m_auth.text.splitlines() if ln.startswith("spra_active_users")]
+    assert active_lines == ["spra_active_users 1.0"]
+    assert auth_client_a["email"] not in m_auth.text
+    assert auth_client_a["user_id"] not in m_auth.text
+
+    # Verify built-in PROCESS_COLLECTOR is registered (emits process_cpu_seconds_total &
+    # process_resident_memory_bytes on Linux/Render without duplicate custom metrics)
+    assert PROCESS_COLLECTOR in REGISTRY._collector_to_names

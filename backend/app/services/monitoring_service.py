@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+import threading
 import time
 from contextlib import contextmanager
 from typing import Any, Dict, Generator, Optional
@@ -46,10 +47,18 @@ try:
         "spra_products_indexed_total",
         "Current number of products indexed for semantic search",
     )
+    ACTIVE_USERS_GAUGE = Gauge(
+        "spra_active_users",
+        "Number of unique authenticated users active within the last 5 minutes",
+    )
 except Exception as exc:  # pragma: no cover
     PROMETHEUS_AVAILABLE = False
     CONTENT_TYPE_LATEST = "text/plain"
     logger.warning("Prometheus client unavailable: %s", exc)
+
+ACTIVE_USERS_WINDOW_SECONDS = 300  # 5 minutes
+_active_users_lock = threading.Lock()
+_active_users: Dict[str, float] = {}
 
 
 # --- Langfuse Setup ---
@@ -110,9 +119,47 @@ def set_indexed_products_count(count: int) -> None:
         pass
 
 
+def _prune_active_users_locked(now: float) -> int:
+    cutoff = now - ACTIVE_USERS_WINDOW_SECONDS
+    expired = [uid for uid, last_seen in _active_users.items() if last_seen <= cutoff]
+    for uid in expired:
+        _active_users.pop(uid, None)
+    return len(_active_users)
+
+
+def record_active_user(user_id: str, now: Optional[float] = None) -> int:
+    """Record an authenticated user as active in memory (never exposed as a metric label)."""
+    if not user_id:
+        return refresh_active_users(now=now)
+    ts = time.monotonic() if now is None else now
+    with _active_users_lock:
+        _active_users[str(user_id)] = ts
+        count = _prune_active_users_locked(ts)
+    if PROMETHEUS_AVAILABLE and settings.enable_prometheus:
+        try:
+            ACTIVE_USERS_GAUGE.set(count)
+        except Exception:
+            pass
+    return count
+
+
+def refresh_active_users(now: Optional[float] = None) -> int:
+    """Prune expired active users (>5 min idle) and sync the spra_active_users gauge."""
+    ts = time.monotonic() if now is None else now
+    with _active_users_lock:
+        count = _prune_active_users_locked(ts)
+    if PROMETHEUS_AVAILABLE and settings.enable_prometheus:
+        try:
+            ACTIVE_USERS_GAUGE.set(count)
+        except Exception:
+            pass
+    return count
+
+
 def get_metrics_payload() -> tuple[bytes, str]:
     if not PROMETHEUS_AVAILABLE:
         return b"# prometheus_client not installed\n", "text/plain; charset=utf-8"
+    refresh_active_users()
     return generate_latest(), CONTENT_TYPE_LATEST
 
 

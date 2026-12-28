@@ -14,6 +14,7 @@ from fastapi import HTTPException, Request, Response, status
 
 from app.config import settings
 from app.services.db_service import db_service
+from app.services.monitoring_service import record_active_user
 
 logger = logging.getLogger(__name__)
 
@@ -176,4 +177,5 @@ def get_current_user(request: Request) -> Dict[str, Any]:
             detail="Session is no longer valid. Please log in again.",
         )
 
+    record_active_user(user["id"])
     return serialize_user(user)
